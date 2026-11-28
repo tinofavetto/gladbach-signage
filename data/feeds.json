@@ -1,6 +1,24 @@
 {
- "stand": "2026-11-28T12:50:31.535Z",
+ "stand": "2026-11-28T20:50:31.261Z",
  "news": [
+  {
+   "dach": "Weihnachtsmarkt nahe des Gladbach-Stadions",
+   "titel": "Zoll-Großeinsatz und Volker Rosin beim Winterzauber",
+   "zeit": "2026-11-28T19:26:17.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Polizeieinsatz nach Spielende",
+   "titel": "Werder-Anhänger zeigen Hitlergruß in Richtung Gladbach-Fans",
+   "zeit": "2026-11-28T16:50:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "„Müssen darüber reden“",
+   "titel": "Gladbach hat neue typische Gegentore",
+   "zeit": "2026-11-28T16:08:15.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Bruch im Spiel",
    "titel": "Blessins Wechsel in Bremen gehen nach hinten los",
@@ -62,12 +80,6 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Albertuskirche in Mönchengladbach",
-   "titel": "Lokalpolitik diskutiert über Tagestreff für Obdachlose – und sich selbst",
-   "zeit": "2026-11-28T05:17:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Borussia-Noten in Bremen",
    "titel": "Sanders Missgeschick folgt auf die Honorat-Gala",
    "zeit": "2026-11-28T00:44:00.000Z",
@@ -83,18 +95,6 @@
    "dach": "3:1-Führung verspielt beim 3:3",
    "titel": "Honorat-Doppelpack reicht Gladbach nicht zum Sieg in Bremen",
    "zeit": "2026-11-27T22:00:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Liveticker zum Nachlesen",
-   "titel": "Schluss in Bremen – Borussia gibt eine 1:3-Führung noch aus der Hand",
-   "zeit": "2026-11-27T21:29:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Ehrlicher Schlagabtausch“",
-   "titel": "Bonhof hält sich bedeckt zum Stegemann-Aus und berichtet von Gespräch mit den Fans",
-   "zeit": "2026-11-27T20:07:42.000Z",
    "quelle": "Borussia"
   }
  ]
