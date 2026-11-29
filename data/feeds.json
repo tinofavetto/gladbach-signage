@@ -1,6 +1,54 @@
 {
- "stand": "2026-11-29T13:09:16.446Z",
+ "stand": "2026-11-29T21:26:16.540Z",
  "news": [
+  {
+   "dach": "„Müssen unseren Job machen“",
+   "titel": "Union Nettetal kassiert deutliche Niederlage gegen Lintfort",
+   "zeit": "2026-11-29T18:40:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Das macht mich fuchsig“",
+   "titel": "TuRa Brüggen bringt sich durch Fehler um Punkte gegen Tönisberg",
+   "zeit": "2026-11-29T17:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Zurück in der Spitzengruppe",
+   "titel": "Borussia gewinnt turbulente Partie in Aldekerk – samt Dosenwurf",
+   "zeit": "2026-11-29T16:16:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Benefiz-Weihnachtsmarkt in Mönchengladbach",
+   "titel": "Der Christkindlmarkt ist ein Hauptgewinn",
+   "zeit": "2026-11-29T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Konzert in Mönchengladbach",
+   "titel": "Höhner Weihnacht – Start der Adventstournee begeistert Fans in NEW Box",
+   "zeit": "2026-11-29T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Weihnachtsmusical am Theater Krefeld",
+   "titel": "Warum die Welt Einhörner braucht",
+   "zeit": "2026-11-29T14:04:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Dienstag ab 20.45 Uhr",
+   "titel": "Borussias Pokal-Duell mit Darmstadt im Liveticker",
+   "zeit": "2026-11-29T14:03:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Fohlenfutter-Podcast",
+   "titel": "Borussia im kompletten Krisenmodus, Bonhofs Entscheidung und ein verspielter Sieg",
+   "zeit": "2026-11-29T13:24:00.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Mühlentorplatz in Mönchengladbach",
    "titel": "Nach Umgestaltung – Rheindahlen hat den zentralen Platz zurück",
@@ -17,18 +65,6 @@
    "dach": "In Mönchengladbach",
    "titel": "„Wir sind entsetzt“ – dieses Graffiti taucht plötzlich überall auf",
    "zeit": "2026-11-29T08:42:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Citymanagement Gladbach",
-   "titel": "„Die Stadt ist lebendig – das müssen wir sichtbar machen“",
-   "zeit": "2026-11-29T07:56:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Weihnachtsmarkt am Borussia-Park",
-   "titel": "Zoll-Großeinsatz und Volker Rosin beim Winterzauber",
-   "zeit": "2026-11-29T07:24:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -56,45 +92,9 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Kolumne Mensch Gladbach",
-   "titel": "Wenn der Stadt ein Licht aufgeht",
-   "zeit": "2026-11-28T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Mode-Riese geht",
-   "titel": "Wann „P&C“ in Mönchengladbach zum letzten Mal öffnet",
-   "zeit": "2026-11-28T10:12:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Cannabis Social Club in Mönchengladbach",
-   "titel": "„Auf dem Schwarzmarkt wird Cannabis teilweise mit Haarspray gestreckt“",
-   "zeit": "2026-11-28T10:04:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Discounter geht",
-   "titel": "Aldi Süd am Rheydter Marktplatz schließt noch vor Weihnachten",
-   "zeit": "2026-11-28T09:35:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Nach der Stegemann-Trennung",
    "titel": "Wird Schröder befördert? So geht es weiter mit Borussias Chefetage",
    "zeit": "2026-11-28T08:51:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Das müssen wir mitnehmen“",
-   "titel": "Blessins gemischte Gefühlswelt nach den späten Gegentoren in Bremen",
-   "zeit": "2026-11-28T07:37:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Borussia-Noten in Bremen",
-   "titel": "Sanders Missgeschick folgt auf die Honorat-Gala",
-   "zeit": "2026-11-28T00:44:00.000Z",
    "quelle": "Borussia"
   }
  ]
