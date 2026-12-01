@@ -1,59 +1,77 @@
 {
- "stand": "2026-11-30T15:07:19.416Z",
+ "stand": "2026-12-01T06:01:50.133Z",
  "news": [
   {
-   "dach": "Supermarkt in Mönchengladbach",
-   "titel": "31-Jähriger sitzt nach Diebstahl in Untersuchungshaft",
-   "zeit": "2026-11-30T14:04:29.000Z",
+   "dach": "Kosten in Mönchengladbach",
+   "titel": "Moderate Friedhofsgebühren im Ranking – Kalkulation für 2027 steht an",
+   "zeit": "2026-12-01T05:17:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Fußballpartien im Kreis",
-   "titel": "Frost und Regen drohen Spiele in Gladbach und Viersen erneut platzen zu lassen",
-   "zeit": "2026-11-30T13:57:48.000Z",
+   "dach": "Vor Pokalspiel gegen Darmstadt",
+   "titel": "Wie steht es um Borussias Stärke in der Favoritenrolle?",
+   "zeit": "2026-12-01T05:12:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Freiwillige Feuerwehr in Mönchengladbach",
+   "titel": "„Man weiß nie, ob sich im nächsten Raum eine Gasflasche oder ein Kampfhund befindet“",
+   "zeit": "2026-12-01T04:22:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Zwischen Festtagsstimmung und Zollkontrollen",
-   "titel": "Plötzlich rücken 55 Einsatzkräfte an – Kontrollen beim Winterzauber Mönchengladbach",
-   "zeit": "2026-11-30T13:25:00.000Z",
+   "dach": "Wirtschaft in Mönchengladbach",
+   "titel": "2765 Jahre – Volksbank im Rheinland ehrt ihre Jubilare",
+   "zeit": "2026-12-01T04:19:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Aufstiegskandidat?",
-   "titel": "Lürrip in der Abwehr unüberwindbar – Derbysieg gegen Geistenbeck",
-   "zeit": "2026-11-30T12:50:31.000Z",
+   "dach": "Bei einem Elfmeterschießen",
+   "titel": "Batz und Blessins Fachwissen aus Belgien können helfen",
+   "zeit": "2026-11-30T19:02:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Diskussion um Spielabbruch",
+   "titel": "Für den einen ist es „übertrieben“, der andere sieht „null Toleranz“",
+   "zeit": "2026-11-30T16:46:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Betrug in Mönchengladbach",
-   "titel": "Falsche Wasserwerkerinnen stehlen dreistelligen Geldbetrag von 63-Jähriger",
-   "zeit": "2026-11-30T12:09:39.000Z",
+   "dach": "Cannabis Social Club in Mönchengladbach",
+   "titel": "Zwischen Droge und Genuss",
+   "zeit": "2026-11-30T16:36:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Kindertheater in Mönchengladbach",
-   "titel": "Von einer Freundschaft, die Grenzen überwindet",
-   "zeit": "2026-11-30T11:29:36.000Z",
+   "dach": "Zwischen Festtagsstimmung und Kontrollen",
+   "titel": "Winterzauber mit Zoll-Großeinsatz und Volker Rosin",
+   "zeit": "2026-11-30T16:30:00.000Z",
    "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Erster Adventssamstag in Mönchengladbach",
+   "titel": "Einzelhändler mit Start ins Weihnachtsgeschäft zufrieden",
+   "zeit": "2026-11-30T16:25:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Politik stimmt in Mönchengladbach zu",
+   "titel": "Nun doch mehr Licht für Tunnel neben dem Hauptbahnhof",
+   "zeit": "2026-11-30T16:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Wir verteilen keine Geschenke“",
+   "titel": "Darum wird es für Gladbachs Lidberg gegen Ex-Klub Darmstadt eng",
+   "zeit": "2026-11-30T15:02:35.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Es winken Millionen-Einnahmen",
    "titel": "Borussia kann sich im DFB-Pokal einen Wintertransfer erspielen",
    "zeit": "2026-11-30T11:05:40.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Geräte 2027 in Mönchengladbach einsatzbereit",
-   "titel": "Rotarier spenden 44.000 Euro für Feuerwehrjugend",
-   "zeit": "2026-11-30T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "50 Jahre Arbeiterwohlfahrt",
-   "titel": "Awo Mönchengladbach feiert Goldjubiläum",
-   "zeit": "2026-11-30T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Erinnerung an den 1. FC Kaiserslautern",
@@ -77,24 +95,6 @@
    "dach": "„Müssen irgendwann auch mal gewinnen“",
    "titel": "Wie sehr hat Füllkrug Borussia mental getroffen?",
    "zeit": "2026-11-29T12:09:47.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Bullshit-Bingo“",
-   "titel": "Gladbach-Fans protestieren in Bremen gegen DFL-Ansetzungen",
-   "zeit": "2026-11-29T05:25:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Polizeieinsatz nach Spielende",
-   "titel": "Werder-Anhänger zeigen Hitlergruß in Richtung Gladbach-Fans",
-   "zeit": "2026-11-28T16:50:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Müssen darüber reden“",
-   "titel": "Gladbach hat neue typische Gegentore",
-   "zeit": "2026-11-28T16:08:15.000Z",
    "quelle": "Borussia"
   }
  ]
