@@ -1,6 +1,60 @@
 {
- "stand": "2026-12-04T14:03:34.613Z",
+ "stand": "2026-12-04T22:07:55.178Z",
  "news": [
+  {
+   "dach": "Leuchtende Trekker und mehr",
+   "titel": "Ein Lichtermeer zieht durch Mönchengladbach",
+   "zeit": "2026-12-04T19:29:56.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Aufsichtsrat trifft Entscheidung",
+   "titel": "Präsidium um Rainer Bonhof in Gladbach vor dem Aus?",
+   "zeit": "2026-12-04T17:17:12.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Interview Oliver Glogau",
+   "titel": "„Ich kann nicht in jedem Spiel eine Brandrede halten“",
+   "zeit": "2026-12-04T16:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Wenn der Nikolaus vom Himmel schwebt",
+   "titel": "Mönchengladbacher Höhenretter seilen sich vom Dach des „Eli“ ab",
+   "zeit": "2026-12-04T16:19:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Stadtfinanzen in Mönchengladbach",
+   "titel": "Was den Kämmerer etwas zuversichtlicher macht",
+   "zeit": "2026-12-04T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ein Tag im Zeichen der Glasmalerei",
+   "titel": "Fachleute diskutieren in Mönchengladbach über die Zukunft der Kirchenkunst",
+   "zeit": "2026-12-04T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Viele Angebote im Advent",
+   "titel": "Mönchengladbach wird zur Stadt der Weihnachtsmärkte",
+   "zeit": "2026-12-04T14:26:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Nachholspiele in der Kreisliga A",
+   "titel": "1. FC Mönchengladbach stoppt die Siegesserie der Viersener",
+   "zeit": "2026-12-04T14:23:03.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Fällt uns einen Tick leichter“",
+   "titel": "Duell der Frustrierten – Gladbach und Bayer müssen in den Umschaltmodus wechseln",
+   "zeit": "2026-12-04T14:23:00.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Samstag ab 15.30 Uhr",
    "titel": "Gladbach zu Gast in Leverkusen – Liveticker zum Spiel",
@@ -14,52 +68,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Polizei Mönchengladbach sucht Zeugen",
-   "titel": "Unfall mit 20-jähriger E-Scooter-Fahrerin",
-   "zeit": "2026-12-04T13:04:34.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "„Hut ab vor der Leistung“",
-   "titel": "Fünffach-Ferderer setzt Odenkirchens Erfolgslauf fort",
-   "zeit": "2026-12-04T12:34:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "5. und 6. Dezember in Mönchengladbach",
-   "titel": "Claus-Markt und Winterlichter – die besten Tipps fürs Wochenende",
-   "zeit": "2026-12-04T12:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Müllgebühren 2027",
-   "titel": "So viel mehr zahlt ein Musterhaushalt in Mönchengladbach für Müll und Straßenreinigung",
-   "zeit": "2026-12-04T11:39:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Außergewöhnlich gute Technik“",
    "titel": "Gladbachs U23 profitiert immer mehr von Sommer-Zugang Karim Affo",
    "zeit": "2026-12-04T11:37:51.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Einkaufszentrum in Gladbach",
-   "titel": "Unbekannte stehlen Kleidung aus Sportgeschäft im Minto",
-   "zeit": "2026-12-04T11:35:14.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Hochschule Niederrhein",
-   "titel": "Studenten sind im Finale eines Design-Wettbewerbs",
-   "zeit": "2026-12-04T11:18:54.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "20 Jahre „Lichtblick“ in Mönchengladbach",
-   "titel": "Von der Sportgruppe zum Gospel-Pop-Chor",
-   "zeit": "2026-12-04T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Kolumne von Winnie Schäfer",
@@ -83,18 +95,6 @@
    "dach": "„Die nötigen Schlüsse ziehen“",
    "titel": "Blessin über die Kader-Qualität und mögliche Transfers",
    "zeit": "2026-12-03T15:10:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Unglückliche Entscheidungen“",
-   "titel": "Nun rücken auch Blessin und Schröder mehr in den Fokus der Gladbach-Krise",
-   "zeit": "2026-12-03T05:38:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Späte Gegentore",
-   "titel": "Das Schlussphasen-Problem wird Gladbach auch im Pokal zum Verhängnis",
-   "zeit": "2026-12-02T12:53:31.000Z",
    "quelle": "Borussia"
   }
  ]
