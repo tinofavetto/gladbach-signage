@@ -1,59 +1,77 @@
 {
- "stand": "2026-12-03T03:36:40.612Z",
+ "stand": "2026-12-04T05:04:26.748Z",
  "news": [
   {
-   "dach": "„Bestmöglichen Bedingungen schaffen“",
-   "titel": "Müller-Wohlfahrt wird Gladbachs Mannschaftsarzt",
-   "zeit": "2026-12-02T17:57:44.000Z",
+   "dach": "Doppelspieltag in der Bundesliga",
+   "titel": "Gladbacher HTC peilt die ersten Punkte gegen Ligarückkehrer an",
+   "zeit": "2026-12-04T04:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Goldene Hochzeit in Mönchengladbach",
+   "titel": "Zur Hochzeit gab es ein Festessen sibirischer Dorffrauen",
+   "zeit": "2026-12-04T04:22:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Freizeittipp in Mönchengladbach ",
+   "titel": "Wichtelzauber im Hardter Wald – das steckt dahinter",
+   "zeit": "2026-12-04T04:19:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Großveranstaltung in Mönchengladbach",
+   "titel": "Wie das Weihnachtswunder auf andere Spendenflüsse wirkt",
+   "zeit": "2026-12-04T04:09:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Einen Schick gibt es nicht",
+   "titel": "Kein echter Knipser – Gladbachs Mittelstürmer-Problematik",
+   "zeit": "2026-12-03T19:00:00.000Z",
    "quelle": "Borussia"
   },
   {
-   "dach": "NRW-Bauministerin kommt nach Mönchengladbach",
-   "titel": "27,4 Millionen Euro für Wissenscampus im Alten Polizeipräsidium",
-   "zeit": "2026-12-02T16:33:00.000Z",
+   "dach": "Platz der Republik in Mönchengladbach",
+   "titel": "U-Haft und Verdacht auf Drogenhandel nach Schwerpunkteinsatz",
+   "zeit": "2026-12-03T17:25:43.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Militärgelände in Mönchengladbach",
-   "titel": "Bundeswehr reserviert sich JHQ und Wegberger Komplex",
-   "zeit": "2026-12-02T16:25:00.000Z",
+   "dach": "Planungsausschuss beschließt Prioritätenliste",
+   "titel": "16 Gewerbegebiete für den Wirtschaftsstandort Mönchengladbach",
+   "zeit": "2026-12-03T16:55:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Offener Ganztag in Mönchengladbach",
-   "titel": "1500 Kinder sollen neuen OGS-Träger bekommen",
-   "zeit": "2026-12-02T16:20:00.000Z",
+   "dach": "Übersicht für Mönchengladbach",
+   "titel": "So steigen die Müllgebühren 2027",
+   "zeit": "2026-12-03T16:54:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Lichtspektakel vor Weihnachten",
-   "titel": "Partnerstadt Roermond leuchtet noch mehr als Mönchengladbach",
-   "zeit": "2026-12-02T16:00:00.000Z",
+   "dach": "Experten über Testosteronmangel",
+   "titel": "„Viele Männer haben Hemmungen, über ihre Sexualität zu sprechen“",
+   "zeit": "2026-12-03T16:50:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "1. PBC Neuwerk",
-   "titel": "Gladbacher Billardspieler holen Goldmedaillen bei Deutscher Meisterschaft",
-   "zeit": "2026-12-02T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
+   "dach": "„Die nötigen Schlüsse ziehen“",
+   "titel": "Blessin über die Kader-Qualität und mögliche Transfers",
+   "zeit": "2026-12-03T15:10:00.000Z",
+   "quelle": "Borussia"
   },
   {
-   "dach": "Verkaufsoffener Sonntag in Mönchengladbach",
-   "titel": "Rheydter Geschäfte öffnen zum Winterzauber",
-   "zeit": "2026-12-02T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
+   "dach": "„Unglückliche Entscheidungen“",
+   "titel": "Nun rücken auch Blessin und Schröder mehr in den Fokus der Gladbach-Krise",
+   "zeit": "2026-12-03T05:38:00.000Z",
+   "quelle": "Borussia"
   },
   {
-   "dach": "Polizei in Mönchengladbach",
-   "titel": "68-jähriger Fußgänger bei Verkehrsunfall schwer verletzt",
-   "zeit": "2026-12-02T14:36:21.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Breite Straße in Mönchengladbach",
-   "titel": "Leiter der neuen Gesamtschule steht fest",
-   "zeit": "2026-12-02T13:57:56.000Z",
-   "quelle": "Mönchengladbach"
+   "dach": "Gladbach holt Teamarzt Müller-Wohlfahrt",
+   "titel": "Schröder erklärt Wechsel in der medizinischen Abteilung",
+   "zeit": "2026-12-02T17:57:44.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Späte Gegentore",
@@ -77,24 +95,6 @@
    "dach": "„So verlieren wir gegen jeden Gegner“",
    "titel": "Batz und Diks giften nach Gladbachs Pokal-Aus gegen Darmstadt",
    "zeit": "2026-12-01T23:15:09.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Pokalaus im Achtelfinale",
-   "titel": "Borussia blamiert sich gegen Zweitligist Darmstadt",
-   "zeit": "2026-12-01T21:39:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Pokalspiel in der Ticker-Nachlese",
-   "titel": "Lakenmacher trifft völlig frei per Kopf – Gladbach scheitert an Darmstadt",
-   "zeit": "2026-12-01T21:29:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Es winken Millionen-Einnahmen",
-   "titel": "Borussia kann sich im DFB-Pokal einen Wintertransfer erspielen",
-   "zeit": "2026-12-01T10:18:00.000Z",
    "quelle": "Borussia"
   }
  ]
