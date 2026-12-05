@@ -1,16 +1,40 @@
 {
- "stand": "2026-12-05T13:09:32.945Z",
+ "stand": "2026-12-05T21:26:20.891Z",
  "news": [
   {
-   "dach": "Samstag ab 15.30 Uhr",
-   "titel": "Gladbach zu Gast in Leverkusen – Liveticker zum Spiel",
-   "zeit": "2026-12-05T12:59:00.000Z",
+   "dach": "Borussias Noten gegen Bayer",
+   "titel": "Batz chancenlos gegen Schick, Sander bei Gegentoren im Fokus",
+   "zeit": "2026-12-05T19:08:00.000Z",
    "quelle": "Borussia"
+  },
+  {
+   "dach": "„Das ist kein Alibi, das ist Fakt“",
+   "titel": "Gladbacher schieben Schiri-Frust nach Pleite in Leverkusen",
+   "zeit": "2026-12-05T18:52:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Torjäger dreht das Spiel",
+   "titel": "Schick mit spätem Hattrick – Bayer schlägt Borussia",
+   "zeit": "2026-12-05T16:29:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Liveticker zum Nachlesen",
+   "titel": "Leverkusen dreht das Spiel gegen Borussia und gewinnt",
+   "zeit": "2026-12-05T16:21:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Wettkampf in Chemnitz",
+   "titel": "Waldnieler Turnerinnen mit Doppelerfolg beim Bundespokal",
+   "zeit": "2026-12-05T14:00:00.000Z",
+   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Entscheidung des Aufsichtsrats",
    "titel": "Präsidium um Rainer Bonhof in Gladbach vor dem Aus?",
-   "zeit": "2026-12-05T12:58:00.000Z",
+   "zeit": "2026-12-05T13:00:00.000Z",
    "quelle": "Borussia"
   },
   {
@@ -62,12 +86,6 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Auf Mönchengladbachs Straßen",
-   "titel": "In der Nacht wird Erdwärme gemessen",
-   "zeit": "2026-12-05T04:09:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Außergewöhnlich gute Technik“",
    "titel": "Gladbachs U23 profitiert immer mehr von Sommer-Zugang Karim Affo",
    "zeit": "2026-12-04T11:37:51.000Z",
@@ -77,24 +95,6 @@
    "dach": "Kolumne von Winnie Schäfer",
    "titel": "„Ich nehme die Mannschaft voll in die Verantwortung“",
    "zeit": "2026-12-04T09:32:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Gladbach holt Teamarzt Müller-Wohlfahrt",
-   "titel": "Schröder erklärt Wechsel in der medizinischen Abteilung",
-   "zeit": "2026-12-04T07:53:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Einen Schick gibt es nicht",
-   "titel": "Kein echter Knipser – Gladbachs Mittelstürmer-Problematik",
-   "zeit": "2026-12-04T06:19:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Die nötigen Schlüsse ziehen“",
-   "titel": "Blessin über die Kader-Qualität und mögliche Transfers",
-   "zeit": "2026-12-03T15:10:00.000Z",
    "quelle": "Borussia"
   }
  ]
