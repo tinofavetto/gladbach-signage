@@ -1,16 +1,64 @@
 {
- "stand": "2026-12-08T04:14:54.054Z",
+ "stand": "2026-12-08T15:48:59.913Z",
  "news": [
   {
-   "dach": "Geropark Mönchengladbach",
-   "titel": "Warum der Geroweiher mit Findlingen bestückt wird",
-   "zeit": "2026-12-08T04:09:00.000Z",
+   "dach": "Straftaten in Rheydt und Hückelhoven",
+   "titel": "Für die Fahrt nach Ungar – 24-Jähriger soll Taxi und Traktor gestohlen haben",
+   "zeit": "2026-12-08T15:43:01.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Weihnachtsmarkt in Mönchengladbach",
-   "titel": "Nach Zollkontrollen beim Winterzauber – es bleibt zunächst bei Verwarnungen",
-   "zeit": "2026-12-08T04:03:00.000Z",
+   "dach": "Am Landgericht Mönchengladbach",
+   "titel": "Vorzeitiges Ende im Prozess um räuberische Erpressung",
+   "zeit": "2026-12-08T13:42:33.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Aktionen gegen Rechtsextremismus",
+   "titel": "Nach Siegmunds Wahl in Sachsen-Anhalt – Mahnwache und Demo in Mönchengladbach",
+   "zeit": "2026-12-08T13:05:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gladbachs Verletztenliste wird kürzer",
+   "titel": "Gute Nachrichten von Leszczynski, Hack und Ullrich",
+   "zeit": "2026-12-08T13:03:50.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Verspätungen und Ausfälle",
+   "titel": "Bahnstrecke zwischen Rheydt und Mönchengladbach gesperrt",
+   "zeit": "2026-12-08T12:47:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Satzungsänderung für 2027",
+   "titel": "Auf Mönchengladbachs Friedhöfen gilt bald Schrittgeschwindigkeit",
+   "zeit": "2026-12-08T11:16:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Nach Elvedi",
+   "titel": "Leeds United lockt den nächsten Langzeit-Borussen auf die Insel",
+   "zeit": "2026-12-08T11:01:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Wirtschaft in Mönchengladbach",
+   "titel": "Digitale Sprinter stellen sich bei Meetup vor",
+   "zeit": "2026-12-08T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Wirtschaft in Mönchengladbach",
+   "titel": "Er will den Mann von Kopf bis Fuß einkleiden",
+   "zeit": "2026-12-08T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Einen anderen Weg einschlagen.“",
+   "titel": "TuRa Brüggen trennt sich von Trainer Markus Müller",
+   "zeit": "2026-12-08T10:55:16.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -18,42 +66,6 @@
    "titel": "Abstiegskampf wird zu Dreikampf – So stehen Gladbachs Chancen",
    "zeit": "2026-12-07T16:20:23.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Sinfoniekonzert in Mönchengladbach",
-   "titel": "Mit Vogelstimmen und Englischhorn in den hohen Norden",
-   "zeit": "2026-12-07T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Erste Nikolaus-Biker-Parade in Mönchengladbach",
-   "titel": "„Wo sonst sieht man so viele Nikoläuse auf einem Haufen?“",
-   "zeit": "2026-12-07T15:14:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "An Parkplatz in Mönchengladbach",
-   "titel": "Zwei Personen müssen nach Unfall ins Krankenhaus gebracht werden",
-   "zeit": "2026-12-07T15:13:54.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Benefizkonzert in Mönchengladbach",
-   "titel": "„Fun and Friends“ stimmen mit dem Chor „Stimmlich“ den zweiten Advent ein",
-   "zeit": "2026-12-07T15:11:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Handball-Oberliga",
-   "titel": "TV Lobberich feiert knappen Derbysieg gegen Süchteln",
-   "zeit": "2026-12-07T15:06:08.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Prozessauftakt in Mönchengladbach",
-   "titel": "Offener Kredit soll zu Morddrohungen geführt haben",
-   "zeit": "2026-12-07T14:51:52.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Fohlenfutter-Podcast",
@@ -83,18 +95,6 @@
    "dach": "„Am Ende sehr unglücklich“",
    "titel": "Borussias U23 verliert in letzter Minute gegen den SC Paderborn",
    "zeit": "2026-12-06T10:17:37.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Borussias Noten gegen Bayer",
-   "titel": "Batz chancenlos gegen Schick, Sander bei Gegentoren im Fokus",
-   "zeit": "2026-12-06T08:41:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Leistungsabfall“ statt „Mehrwert“",
-   "titel": "Blessins entlarvende Worte in Richtung der Gladbacher Bankdrücker",
-   "zeit": "2026-12-06T08:33:00.000Z",
    "quelle": "Borussia"
   }
  ]
