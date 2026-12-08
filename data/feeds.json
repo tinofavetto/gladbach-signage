@@ -1,16 +1,58 @@
 {
- "stand": "2026-12-07T14:57:35.217Z",
+ "stand": "2026-12-08T04:14:54.054Z",
  "news": [
   {
-   "dach": "Winterliches Fest",
-   "titel": "Gladbacher Altstadt hat wieder „Alle Lampen an“",
-   "zeit": "2026-12-07T14:33:00.000Z",
+   "dach": "Geropark Mönchengladbach",
+   "titel": "Warum der Geroweiher mit Findlingen bestückt wird",
+   "zeit": "2026-12-08T04:09:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Vorweihnachtszeit in Mönchengladbach",
-   "titel": "Gemeinsames Singen bei den Giesenkirchener Rathauslichtern",
-   "zeit": "2026-12-07T14:17:23.000Z",
+   "dach": "Weihnachtsmarkt in Mönchengladbach",
+   "titel": "Nach Zollkontrollen beim Winterzauber – es bleibt zunächst bei Verwarnungen",
+   "zeit": "2026-12-08T04:03:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Das sagt der Computer",
+   "titel": "Abstiegskampf wird zu Dreikampf – So stehen Gladbachs Chancen",
+   "zeit": "2026-12-07T16:20:23.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Sinfoniekonzert in Mönchengladbach",
+   "titel": "Mit Vogelstimmen und Englischhorn in den hohen Norden",
+   "zeit": "2026-12-07T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Erste Nikolaus-Biker-Parade in Mönchengladbach",
+   "titel": "„Wo sonst sieht man so viele Nikoläuse auf einem Haufen?“",
+   "zeit": "2026-12-07T15:14:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "An Parkplatz in Mönchengladbach",
+   "titel": "Zwei Personen müssen nach Unfall ins Krankenhaus gebracht werden",
+   "zeit": "2026-12-07T15:13:54.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Benefizkonzert in Mönchengladbach",
+   "titel": "„Fun and Friends“ stimmen mit dem Chor „Stimmlich“ den zweiten Advent ein",
+   "zeit": "2026-12-07T15:11:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Handball-Oberliga",
+   "titel": "TV Lobberich feiert knappen Derbysieg gegen Süchteln",
+   "zeit": "2026-12-07T15:06:08.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Prozessauftakt in Mönchengladbach",
+   "titel": "Offener Kredit soll zu Morddrohungen geführt haben",
+   "zeit": "2026-12-07T14:51:52.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -20,46 +62,10 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Gemischte Ausbeute",
-   "titel": "Gladbacher HTC löst den Knoten in der Halle",
-   "zeit": "2026-12-07T13:02:43.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Shakespeare in Mönchengladbach",
-   "titel": "Operngala mit Schuld, Wahn und Eifersucht",
-   "zeit": "2026-12-07T12:52:58.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Erste Nikolaus-Biker-Parade in Mönchengladbach",
-   "titel": "„Wo sonst sieht man so viele Nikoläuse auf einem Haufen?“",
-   "zeit": "2026-12-07T11:11:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Städtische Kliniken Mönchengladbach ",
-   "titel": "Eli informiert Patienten und Angehörige über Krebs",
-   "zeit": "2026-12-07T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Tribüne statt Stammplatz",
    "titel": "Konoplia ist unter Blessin außen vor – verlässt er Gladbach im Winter?",
    "zeit": "2026-12-07T09:53:33.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Angebot für Wohnungslose in Mönchengladbach",
-   "titel": "Katholische Kirche fordert Tagestreff an neuem Standort",
-   "zeit": "2026-12-07T05:19:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Konzert in Mönchengladbach",
-   "titel": "20 Jahre „Christmas Classics“ mit Emotionen und Krippenspiel",
-   "zeit": "2026-12-07T04:22:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Werden keinen Spieler kaufen“",
@@ -89,12 +95,6 @@
    "dach": "„Leistungsabfall“ statt „Mehrwert“",
    "titel": "Blessins entlarvende Worte in Richtung der Gladbacher Bankdrücker",
    "zeit": "2026-12-06T08:33:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Das ist kein Alibi, das ist Fakt“",
-   "titel": "Gladbacher schieben Schiri-Frust nach Pleite in Leverkusen",
-   "zeit": "2026-12-06T08:32:00.000Z",
    "quelle": "Borussia"
   }
  ]
