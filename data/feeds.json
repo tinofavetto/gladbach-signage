@@ -1,59 +1,77 @@
 {
- "stand": "2026-12-09T01:45:22.472Z",
+ "stand": "2026-12-09T17:46:43.276Z",
  "news": [
   {
-   "dach": "„Licht an – Hass aus“",
-   "titel": "100 Mönchengladbacher halten Mahnwache gegen rechtsextreme Politik",
-   "zeit": "2026-12-08T18:46:00.000Z",
+   "dach": "Interne Mail liefert Einblicke",
+   "titel": "Ein Aufsichtsratsmitglied erhebt Vorwürfe gegen Borussias Präsidium",
+   "zeit": "2026-12-09T16:53:04.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Landgericht Mönchengladbach",
+   "titel": "33-Jähriger terrorisiert Familie und wird zu fünf Jahren Haft verurteilt",
+   "zeit": "2026-12-09T16:00:53.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Verspätungen und Ausfälle",
-   "titel": "Bahnstrecke im Raum Mönchengladbach gesperrt – Brücke wird abgerissen",
-   "zeit": "2026-12-08T16:51:00.000Z",
+   "dach": "Verspätungen und Ausfälle bei Mönchengladbach",
+   "titel": "Brücke Hangbuschweg wird abgerissen – und sorgt für Bahnchaos",
+   "zeit": "2026-12-09T14:41:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Förderung für Mönchengladbacher Wissenscampus",
-   "titel": "„Wir investieren in einen Ort, an dem Wissen geteilt wird und Gründungsideen entstehen“",
-   "zeit": "2026-12-08T16:45:00.000Z",
+   "dach": "Hardterbroich-Pesch in Mönchengladbach",
+   "titel": "Falsche Wasserwerkerinnen bestehlen 87-Jährige",
+   "zeit": "2026-12-09T14:25:39.000Z",
    "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Innenstadt von Gladbach",
+   "titel": "Umbau am Sonnenhausplatz soll bald beginnen",
+   "zeit": "2026-12-09T13:03:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Vortrag in Mönchengladbach zu Hamas-Überfall",
+   "titel": "Von dem Versuch, das Unsagbare sagbar zu machen",
+   "zeit": "2026-12-09T13:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Feuerwehr Mönchengladbach im Einsatz",
+   "titel": "Schon wieder brennender Müll an der Dessauer Straße",
+   "zeit": "2026-12-09T12:00:23.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Konzert Sommer 2027 in Mönchengladbach",
+   "titel": "Chemical Brothers mit Big Beat im Sparkassenpark",
+   "zeit": "2026-12-09T12:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Städtische Kliniken Mönchengladbach ",
+   "titel": "Zentrum für Geriatrie erhält erneut Qualitätssiegel",
+   "zeit": "2026-12-09T11:29:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Vom Tribünengast zum Stammspieler",
+   "titel": "Die Gründe der wundersamen Neuhaus-Wende in Gladbach",
+   "zeit": "2026-12-09T11:02:00.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Gerüchte werden konkreter",
    "titel": "Poker um Gladbachs Mohya geht in die nächste Phase",
-   "zeit": "2026-12-08T16:25:00.000Z",
+   "zeit": "2026-12-09T09:34:00.000Z",
    "quelle": "Borussia"
   },
   {
-   "dach": "Tagebau Garzweiler",
-   "titel": "Gesellschaft für Internationale Gartenausstellung 2037 gegründet",
-   "zeit": "2026-12-08T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Aufsteiger in die 3. Bundesliga",
-   "titel": "TTC Waldniel beendet die Hinrunde auf Platz fünf",
-   "zeit": "2026-12-08T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Straftaten in Rheydt und Hückelhoven",
-   "titel": "Für die Fahrt nach Ungarn – 24-Jähriger soll Taxi und Traktor gestohlen haben",
-   "zeit": "2026-12-08T15:43:01.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Am Landgericht Mönchengladbach",
-   "titel": "Vorzeitiges Ende im Prozess um räuberische Erpressung",
-   "zeit": "2026-12-08T13:42:33.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Aktionen gegen Rechtsextremismus",
-   "titel": "Nach Siegmunds Wahl in Sachsen-Anhalt – Mahnwache und Demo in Mönchengladbach",
-   "zeit": "2026-12-08T13:05:00.000Z",
-   "quelle": "Mönchengladbach"
+   "dach": "„Was ich nicht leiden kann ...“",
+   "titel": "Das ist Blessins Art, mit Niederlagen umzugehen",
+   "zeit": "2026-12-09T05:12:00.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Gladbachs Verletztenliste wird kürzer",
@@ -77,24 +95,6 @@
    "dach": "Fohlenfutter-Podcast",
    "titel": "Borussias Einbrüche, Transfermarkt-Ausblicke und eine Kleindienst-Idee",
    "zeit": "2026-12-07T13:38:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Tribüne statt Stammplatz",
-   "titel": "Konoplia ist unter Blessin außen vor – verlässt er Gladbach im Winter?",
-   "zeit": "2026-12-07T09:53:33.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Werden keinen Spieler kaufen“",
-   "titel": "Wie Borussia das Transferfenster angeht und wer im Blickfeld stehen könnte",
-   "zeit": "2026-12-06T17:10:38.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Zu viele Defizite",
-   "titel": "Besiegeln diese fünf Probleme Borussias Abstieg?",
-   "zeit": "2026-12-06T12:27:07.000Z",
    "quelle": "Borussia"
   }
  ]
