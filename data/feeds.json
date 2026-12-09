@@ -1,9 +1,45 @@
 {
- "stand": "2026-12-08T15:48:59.913Z",
+ "stand": "2026-12-09T01:45:22.472Z",
  "news": [
   {
+   "dach": "„Licht an – Hass aus“",
+   "titel": "100 Mönchengladbacher halten Mahnwache gegen rechtsextreme Politik",
+   "zeit": "2026-12-08T18:46:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Verspätungen und Ausfälle",
+   "titel": "Bahnstrecke im Raum Mönchengladbach gesperrt – Brücke wird abgerissen",
+   "zeit": "2026-12-08T16:51:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Förderung für Mönchengladbacher Wissenscampus",
+   "titel": "„Wir investieren in einen Ort, an dem Wissen geteilt wird und Gründungsideen entstehen“",
+   "zeit": "2026-12-08T16:45:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gerüchte werden konkreter",
+   "titel": "Poker um Gladbachs Mohya geht in die nächste Phase",
+   "zeit": "2026-12-08T16:25:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Tagebau Garzweiler",
+   "titel": "Gesellschaft für Internationale Gartenausstellung 2037 gegründet",
+   "zeit": "2026-12-08T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Aufsteiger in die 3. Bundesliga",
+   "titel": "TTC Waldniel beendet die Hinrunde auf Platz fünf",
+   "zeit": "2026-12-08T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
    "dach": "Straftaten in Rheydt und Hückelhoven",
-   "titel": "Für die Fahrt nach Ungar – 24-Jähriger soll Taxi und Traktor gestohlen haben",
+   "titel": "Für die Fahrt nach Ungarn – 24-Jähriger soll Taxi und Traktor gestohlen haben",
    "zeit": "2026-12-08T15:43:01.000Z",
    "quelle": "Mönchengladbach"
   },
@@ -26,40 +62,10 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Verspätungen und Ausfälle",
-   "titel": "Bahnstrecke zwischen Rheydt und Mönchengladbach gesperrt",
-   "zeit": "2026-12-08T12:47:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Satzungsänderung für 2027",
-   "titel": "Auf Mönchengladbachs Friedhöfen gilt bald Schrittgeschwindigkeit",
-   "zeit": "2026-12-08T11:16:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Nach Elvedi",
    "titel": "Leeds United lockt den nächsten Langzeit-Borussen auf die Insel",
    "zeit": "2026-12-08T11:01:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Wirtschaft in Mönchengladbach",
-   "titel": "Digitale Sprinter stellen sich bei Meetup vor",
-   "zeit": "2026-12-08T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Wirtschaft in Mönchengladbach",
-   "titel": "Er will den Mann von Kopf bis Fuß einkleiden",
-   "zeit": "2026-12-08T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "„Einen anderen Weg einschlagen.“",
-   "titel": "TuRa Brüggen trennt sich von Trainer Markus Müller",
-   "zeit": "2026-12-08T10:55:16.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Das sagt der Computer",
@@ -89,12 +95,6 @@
    "dach": "Zu viele Defizite",
    "titel": "Besiegeln diese fünf Probleme Borussias Abstieg?",
    "zeit": "2026-12-06T12:27:07.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Am Ende sehr unglücklich“",
-   "titel": "Borussias U23 verliert in letzter Minute gegen den SC Paderborn",
-   "zeit": "2026-12-06T10:17:37.000Z",
    "quelle": "Borussia"
   }
  ]
