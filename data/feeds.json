@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-12T10:55:49.119Z",
+ "stand": "2026-12-13T02:42:08.780Z",
  "news": [
+  {
+   "dach": "Motor und Torschütze beim 2:2",
+   "titel": "Wael Mohya beeindruckt Borussia-Bosse und Eintracht-Coach Adi Hütter",
+   "zeit": "2026-12-12T23:22:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Noten zum 2:2",
+   "titel": "Mohya glänzt nicht nur bei seinem Tor, Honorat enttäuscht, Neuhaus hat Pech",
+   "zeit": "2026-12-12T23:21:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Sperrung am Kapuzinerplatz in Gladbach",
+   "titel": "Einsatzkräfte haben sich auf Suizidversuch eines Mannes vorbereitet",
+   "zeit": "2026-12-12T20:09:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Auftakt der 107-Stunden-Aktion",
+   "titel": "Wie der Start des „WDR 2 Weihnachtswunders“ Augen funkeln lässt",
+   "zeit": "2026-12-12T19:38:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Remis im Bundesliga-Topspiel",
+   "titel": "Borussia verspielt zwei Führungen gegen Frankfurt",
+   "zeit": "2026-12-12T19:33:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Liveticker zum Nachlesen",
+   "titel": "Borussia spielt 2:2 gegen Frankfurt",
+   "zeit": "2026-12-12T19:20:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Programm-Übersicht in Mönchengladbach",
+   "titel": "Alle Tage des „WDR 2 Weihnachtswunders“ – eine Programmübersicht",
+   "zeit": "2026-12-12T17:49:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Demo gegen Rechtsextremismus in Gladbach",
+   "titel": "„Vielfalt ist keine Bedrohung, sondern eine Stärke“",
+   "zeit": "2026-12-12T15:21:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Verspätungen und Ausfälle bei Mönchengladbach",
+   "titel": "Brücke Hangbuschweg ist abgerissen worden – und sorgte für Bahnchaos",
+   "zeit": "2026-12-12T14:06:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kolumne Mensch Gladbach",
+   "titel": "Ein neuer Platz für die Nacht – und den Tag",
+   "zeit": "2026-12-12T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Rheydt or wrong“",
+   "titel": "Wie der Musiker Hugleboy seinen Stadtteil zum Sound macht",
+   "zeit": "2026-12-12T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "„WDR 2 Weihnachtswunder“ in Mönchengladbach",
    "titel": "Straßensperrungen, Haltestellenverlegungen und mehr - was Sie wissen müssen",
@@ -8,57 +74,9 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Festival im Sparkassenpark",
-   "titel": "Diese Bands rocken das Bobfest 2027 in Mönchengladbach",
-   "zeit": "2026-12-12T08:36:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Breitbeiniger Wildwestfußball“",
    "titel": "Hütter kennt, was Blessin in Gladbach gerade erlebt",
    "zeit": "2026-12-12T08:12:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Obere Hindenburgstraße",
-   "titel": "„Burger King“ eröffnet neues Restaurant in der Gladbacher Innenstadt",
-   "zeit": "2026-12-12T06:37:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Geplanter Umbau in Mönchengladbach",
-   "titel": "„Alter Markt soll ein Platz für alle werden“",
-   "zeit": "2026-12-12T05:17:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Nachbarschaft in Mönchengladbach-Wanlo",
-   "titel": "„Aus dem Dagegensein ist immer noch eins geblieben: einmischen“",
-   "zeit": "2026-12-12T04:22:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Neuer Förderer in Mönchengladbach",
-   "titel": "Metallarbeitgeberverband unterstützt die JuniorUni mit 100.000 Euro",
-   "zeit": "2026-12-12T04:09:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Einkaufszentrum in Gladbach",
-   "titel": "Kind verletzt sich an Rolltreppe im Minto und wird ins Krankenhaus gebracht",
-   "zeit": "2026-12-11T17:11:27.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "LEG-Wohnungen in Mönchengladbach",
-   "titel": "Mieter frieren fast zwei Wochen bei neun Grad in den Räumen",
-   "zeit": "2026-12-11T16:35:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Liveticker zum Spiel",
-   "titel": "Borussia peilt gegen Frankfurt ersten Heimsieg der Saison an",
-   "zeit": "2026-12-11T15:50:00.000Z",
    "quelle": "Borussia"
   },
   {
@@ -77,24 +95,6 @@
    "dach": "Fohlenfutter-Debatte",
    "titel": "Muss Blessin Borussias Spielidee für mehr Erfolg ändern?",
    "zeit": "2026-12-11T10:05:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Freue mich, ihn wiederzusehen“",
-   "titel": "Gladbachs Scally lobt Adi Hütter und spricht über seine Stärken",
-   "zeit": "2026-12-11T08:31:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Darüber sind wir klar“",
-   "titel": "Blessins Freude, Schröder über Transfer-Leitplanken und die Nicolas-Zukunft",
-   "zeit": "2026-12-10T15:02:22.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Kader-Update",
-   "titel": "Zahlreiche Verlierer fressen Mohyas großes Marktwert-Plus in Gladbach auf",
-   "zeit": "2026-12-10T12:08:25.000Z",
    "quelle": "Borussia"
   }
  ]
