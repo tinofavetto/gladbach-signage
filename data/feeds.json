@@ -1,6 +1,24 @@
 {
- "stand": "2026-12-13T18:56:59.879Z",
+ "stand": "2026-12-14T08:35:30.918Z",
  "news": [
+  {
+   "dach": "Blessin hat mehr Auswahl",
+   "titel": "Die Verlierer der verbesserten Personalsituation in Gladbach",
+   "zeit": "2026-12-14T05:21:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Winterzauber in Rheydt",
+   "titel": "Geschichte vom „Wunderstaub“ beim Rheydter Winterzauber",
+   "zeit": "2026-12-14T04:03:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Unisex-Preise beim Friseur in Mönchengladbach",
+   "titel": "„Da ist ein Mensch, der hat Haare und die werden bei uns bearbeitet“",
+   "zeit": "2026-12-14T04:03:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "„Die Jungs marschieren“",
    "titel": "Diane ragt heraus – ASV Süchteln dominiert Nettetal im Derby",
@@ -44,18 +62,6 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Odenkirchener Straße in Mönchengladbach",
-   "titel": "Unfall mit mehreren Autos nahe der Jet-Tankstelle",
-   "zeit": "2026-12-13T12:58:20.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Konzert in Mönchengladbach",
-   "titel": "Vor dem „Größten Frauenchor Deutschlands“ geht sogar die Leiterin auf die Knie",
-   "zeit": "2026-12-13T12:53:34.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Kann gut sein“",
    "titel": "Blessin hat im Krisengipfel auf Schalke mit Kleindienst etwas vor",
    "zeit": "2026-12-13T11:48:13.000Z",
@@ -89,12 +95,6 @@
    "dach": "Remis im Bundesliga-Topspiel",
    "titel": "Borussia verspielt zwei Führungen gegen Frankfurt",
    "zeit": "2026-12-12T19:33:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Liveticker zum Nachlesen",
-   "titel": "Borussia spielt 2:2 gegen Frankfurt",
-   "zeit": "2026-12-12T19:20:00.000Z",
    "quelle": "Borussia"
   }
  ]
