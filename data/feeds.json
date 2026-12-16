@@ -1,16 +1,58 @@
 {
- "stand": "2026-12-16T15:14:35.623Z",
+ "stand": "2026-12-16T22:44:07.299Z",
  "news": [
   {
-   "dach": "Mönchengladbacher Laden",
-   "titel": "44-Jähriger soll Spielzeuge gestohlen haben",
-   "zeit": "2026-12-16T14:09:16.000Z",
+   "dach": "Finale in Mönchengladbach",
+   "titel": "Spendenaktion „WDR 2 Weihnachtswunder“ sammelt Rekordsumme",
+   "zeit": "2026-12-16T20:49:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Polizei Mönchengladbach ermittelt",
-   "titel": "Unbekannte sprengen Zigarettenautomat in Mülfort",
-   "zeit": "2026-12-16T14:07:49.000Z",
+   "dach": "Politik in Mönchengladbach",
+   "titel": "Groko aus CDU und SPD beschließt Haushalt mit tiefroten Zahlen",
+   "zeit": "2026-12-16T19:29:25.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Nach langer Diskussion in Mönchengladbach",
+   "titel": "Tagestreff wird auch in Albertuskirche bezuschusst – unter Bedingungen",
+   "zeit": "2026-12-16T17:23:01.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Chance, sich neu aufzustellen“",
+   "titel": "Wann erste Entscheidungen in Gladbachs Führungsetage zu erwarten sind",
+   "zeit": "2026-12-16T16:37:51.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Großbaustelle in Mönchengladbach",
+   "titel": "Was den Umbau an der Lüpertzender Straße ausbremst",
+   "zeit": "2026-12-16T16:35:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Prozess in Mönchengladbach",
+   "titel": "Überfälle auf acht Frauen – Mutmaßlicher Serientäter vor Gericht",
+   "zeit": "2026-12-16T16:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kosten für Eltern",
+   "titel": "NRW will drittes beitragsfreies Kitajahr – was das für Mönchengladbach bedeutet",
+   "zeit": "2026-12-16T16:25:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ausgehtipps für Mönchengladbach",
+   "titel": "Harry-Potter-Konzert und die \"Weihnachtsgeschichte\" – was die Kultur vom 17. bis zum 20. Dezember bietet",
+   "zeit": "2026-12-16T16:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Letztes Heimspiel für die Borussia",
+   "titel": "„Das Spiel gegen Essen wird ein richtiges Brett für uns“",
+   "zeit": "2026-12-16T16:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -18,42 +60,6 @@
    "titel": "Sander fehlt weiterhin, Castrop hört früher auf, Kleindienst mit Turneinlage",
    "zeit": "2026-12-16T13:58:41.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Trickbetrug in Wohnung",
-   "titel": "86-Jährige durchschaut falsche Wasserwerkerinnen in ihrer Wohnung",
-   "zeit": "2026-12-16T13:20:54.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Ausgehtipps für Mönchengladbach",
-   "titel": "Harry-Potter-Konzert und die \"Weihnachtsgeschichte\" – was die Kultur vom 17. bis zum 20. Dezember bietet",
-   "zeit": "2026-12-16T11:58:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kosten für Eltern",
-   "titel": "NRW will drittes beitragsfreies Kitajahr – was das für Mönchengladbach bedeutet",
-   "zeit": "2026-12-16T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Einsätze in Mönchengladbach ",
-   "titel": "Wenn die Seele Erste Hilfe braucht",
-   "zeit": "2026-12-16T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Haus in Mönchengladbach-Holt ist Pilotprojekt",
-   "titel": "Fassadensanierung mit kleinen Holzteilen ist schneller",
-   "zeit": "2026-12-16T10:15:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kliniken Maria Hilf",
-   "titel": "Der Präsident der Deutschen Krebsgesellschaft kommt aus Mönchengladbach",
-   "zeit": "2026-12-16T09:30:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Wir werden nicht absteigen“",
@@ -89,12 +95,6 @@
    "dach": "Fohlenfutter-Podcast",
    "titel": "Mohya-Loblied, Sander-Kritik und Borussias Krisengipfel auf Schalke",
    "zeit": "2026-12-14T15:04:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Blessin hat mehr Auswahl",
-   "titel": "Die Verlierer der verbesserten Personalsituation in Gladbach",
-   "zeit": "2026-12-14T05:21:00.000Z",
    "quelle": "Borussia"
   }
  ]
