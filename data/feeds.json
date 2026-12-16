@@ -1,59 +1,71 @@
 {
- "stand": "2026-12-16T02:35:15.342Z",
+ "stand": "2026-12-16T15:14:35.623Z",
  "news": [
+  {
+   "dach": "Mönchengladbacher Laden",
+   "titel": "44-Jähriger soll Spielzeuge gestohlen haben",
+   "zeit": "2026-12-16T14:09:16.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Polizei Mönchengladbach ermittelt",
+   "titel": "Unbekannte sprengen Zigarettenautomat in Mülfort",
+   "zeit": "2026-12-16T14:07:49.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gladbachs Training wird intensiver ",
+   "titel": "Sander fehlt weiterhin, Castrop hört früher auf, Kleindienst mit Turneinlage",
+   "zeit": "2026-12-16T13:58:41.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Trickbetrug in Wohnung",
+   "titel": "86-Jährige durchschaut falsche Wasserwerkerinnen in ihrer Wohnung",
+   "zeit": "2026-12-16T13:20:54.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ausgehtipps für Mönchengladbach",
+   "titel": "Harry-Potter-Konzert und die \"Weihnachtsgeschichte\" – was die Kultur vom 17. bis zum 20. Dezember bietet",
+   "zeit": "2026-12-16T11:58:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kosten für Eltern",
+   "titel": "NRW will drittes beitragsfreies Kitajahr – was das für Mönchengladbach bedeutet",
+   "zeit": "2026-12-16T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Einsätze in Mönchengladbach ",
+   "titel": "Wenn die Seele Erste Hilfe braucht",
+   "zeit": "2026-12-16T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Haus in Mönchengladbach-Holt ist Pilotprojekt",
+   "titel": "Fassadensanierung mit kleinen Holzteilen ist schneller",
+   "zeit": "2026-12-16T10:15:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kliniken Maria Hilf",
+   "titel": "Der Präsident der Deutschen Krebsgesellschaft kommt aus Mönchengladbach",
+   "zeit": "2026-12-16T09:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Wir werden nicht absteigen“",
+   "titel": "Was Kramer im Gladbacher Abstiegskampf optimistisch stimmt",
+   "zeit": "2026-12-16T05:30:00.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Start in die Schalke-Woche",
    "titel": "Sander verpasst den Auftakt, Blessin formuliert deutliche Forderung an die Borussen",
    "zeit": "2026-12-15T16:24:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Prozess am Landgericht Mönchengladbach",
-   "titel": "Angeklagter (24) gesteht Auto-Diebstähle und Eingriff in Straßenverkehr",
-   "zeit": "2026-12-15T16:13:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Olympia-Traum einer 14-Jährigen",
-   "titel": "Wie Leistungsschwimmerin Lia Hartmannshenn mit Druck umgeht",
-   "zeit": "2026-12-15T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Beim „WDR 2 Weihnachtswunder“ in Gladbach",
-   "titel": "Hendrik Wüst wünscht sich friedvolle Stimmung auch nach Weihnachten",
-   "zeit": "2026-12-15T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Nachts in Mönchengladbach",
-   "titel": "Schwarzer Audi Q7 wird am Bökelberg gestohlen",
-   "zeit": "2026-12-15T14:02:25.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Polizei Mönchengladbach sucht Zeugen",
-   "titel": "Falsche Wasserwerkerinnen bestehlen 94-Jährige",
-   "zeit": "2026-12-15T13:55:47.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Start ab 3. Januar",
-   "titel": "Das sind die Termine der Hallenturniere im Kreis Viersen",
-   "zeit": "2026-12-15T12:54:13.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Polizei und Feuerwehr Mönchengladbach",
-   "titel": "Großeinsatz beim „WDR 2 Weihnachtswunder“ – wegen Jugendlichen auf Haus Westland",
-   "zeit": "2026-12-15T11:08:33.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Wie es in Mönchengladbach weitergeht",
-   "titel": "Drohende Insolvenz von OGS-Träger ist „absolute Ausnahmesituation“",
-   "zeit": "2026-12-15T11:03:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Möchte aus der Situation in Gladbach raus“",
@@ -83,18 +95,6 @@
    "dach": "Blessin hat mehr Auswahl",
    "titel": "Die Verlierer der verbesserten Personalsituation in Gladbach",
    "zeit": "2026-12-14T05:21:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Revanche gegen Jena",
-   "titel": "Borussia-Frauen feiern höchsten Saisonsieg gegen Jena",
-   "zeit": "2026-12-13T16:41:05.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Daran müssen sie sich klammern“",
-   "titel": "Effenberg wettet, Gladbach bietet etwas an",
-   "zeit": "2026-12-13T16:10:59.000Z",
    "quelle": "Borussia"
   }
  ]
