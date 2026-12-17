@@ -1,22 +1,58 @@
 {
- "stand": "2026-12-16T22:44:07.299Z",
+ "stand": "2026-12-17T10:52:14.226Z",
  "news": [
   {
-   "dach": "Finale in Mönchengladbach",
-   "titel": "Spendenaktion „WDR 2 Weihnachtswunder“ sammelt Rekordsumme",
-   "zeit": "2026-12-16T20:49:00.000Z",
+   "dach": "„Es ist enorm wichtig“",
+   "titel": "Blessins „Endspiele“ – so liefen sie bisher für Gladbachs Trainer",
+   "zeit": "2026-12-17T09:04:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Weihnachten 2026 in Korschenbroich",
+   "titel": "Vater und Sohn kochen für Bedürftige an Heiligabend",
+   "zeit": "2026-12-17T08:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
    "dach": "Politik in Mönchengladbach",
    "titel": "Groko aus CDU und SPD beschließt Haushalt mit tiefroten Zahlen",
-   "zeit": "2026-12-16T19:29:25.000Z",
+   "zeit": "2026-12-17T06:03:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Nach langer Diskussion in Mönchengladbach",
-   "titel": "Tagestreff wird auch in Albertuskirche bezuschusst – unter Bedingungen",
-   "zeit": "2026-12-16T17:23:01.000Z",
+   "dach": "Kult-Kneipe am Mönchengladbacher Hbf",
+   "titel": "Humboldt-Schänke steht vor dem Aus",
+   "zeit": "2026-12-17T05:19:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gruppe 1 der Hallenstadtmeisterschaft",
+   "titel": "„Hätte mich früher aufgeregt, wenn ich nur drei Hallenauftritte gehabt hätte“",
+   "zeit": "2026-12-17T04:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Preis der Arbeitsagentur Mönchengladbach",
+   "titel": "Rewe-Markt Sieger für vorbildliche Integration ausgezeichnet",
+   "zeit": "2026-12-17T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Weihnachtscircus in Mönchengladbach",
+   "titel": "Internationale Artisten proben auf neuer Wasserbühne",
+   "zeit": "2026-12-17T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "",
+   "titel": "Unternehmerschaft Metall- und Elektroindustrie Mönchengladbach: Geschäftsführer Reinhold Schneider geht nach mehr als 26 Jahren in Ruhestand",
+   "zeit": "2026-12-17T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Verabschiedung in Mönchengladbach",
+   "titel": "Fred Hendricks verlässt Volksbank-Aufsichtsrat nach 38 Jahren",
+   "zeit": "2026-12-17T04:06:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -24,36 +60,6 @@
    "titel": "Wann erste Entscheidungen in Gladbachs Führungsetage zu erwarten sind",
    "zeit": "2026-12-16T16:37:51.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Großbaustelle in Mönchengladbach",
-   "titel": "Was den Umbau an der Lüpertzender Straße ausbremst",
-   "zeit": "2026-12-16T16:35:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Prozess in Mönchengladbach",
-   "titel": "Überfälle auf acht Frauen – Mutmaßlicher Serientäter vor Gericht",
-   "zeit": "2026-12-16T16:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kosten für Eltern",
-   "titel": "NRW will drittes beitragsfreies Kitajahr – was das für Mönchengladbach bedeutet",
-   "zeit": "2026-12-16T16:25:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Ausgehtipps für Mönchengladbach",
-   "titel": "Harry-Potter-Konzert und die \"Weihnachtsgeschichte\" – was die Kultur vom 17. bis zum 20. Dezember bietet",
-   "zeit": "2026-12-16T16:20:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Letztes Heimspiel für die Borussia",
-   "titel": "„Das Spiel gegen Essen wird ein richtiges Brett für uns“",
-   "zeit": "2026-12-16T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Gladbachs Training wird intensiver ",
@@ -89,12 +95,6 @@
    "dach": "Wieder ein Aussetzer",
    "titel": "Sanders Patzer kosten Borussia Punkte – ist er für Blessin wirklich unantastbar?",
    "zeit": "2026-12-14T15:17:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Fohlenfutter-Podcast",
-   "titel": "Mohya-Loblied, Sander-Kritik und Borussias Krisengipfel auf Schalke",
-   "zeit": "2026-12-14T15:04:00.000Z",
    "quelle": "Borussia"
   }
  ]
