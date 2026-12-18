@@ -1,59 +1,77 @@
 {
- "stand": "2026-12-18T10:26:40.917Z",
+ "stand": "2026-12-18T16:27:59.305Z",
  "news": [
   {
-   "dach": "Übersicht für 2026",
-   "titel": "Das sind die Weihnachtsgottesdienste in Mönchengladbach",
-   "zeit": "2026-12-18T09:57:00.000Z",
+   "dach": "TV-Reporter im Gespräch",
+   "titel": "„Nicht mehr dafür gemacht“ – Kai Ebel blickt zwiegespalten aufs Formel-1-Aus bei RTL",
+   "zeit": "2026-12-18T16:10:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Unfall auf der Hohenzollernstraße in Mönchengladbach",
-   "titel": "Taxi prallt gegen Baum – drei Verletzte",
-   "zeit": "2026-12-18T09:49:34.000Z",
+   "dach": "Krankenhaus in Mönchengladbach",
+   "titel": "Kindernotaufnahme des „Eli“ schlägt Alarm – „unsere Teams arbeiten am Limit“",
+   "zeit": "2026-12-18T16:08:59.000Z",
    "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kreuzung in Gladbach gesperrt",
+   "titel": "20-Jährige bei Unfall auf der Fliethstraße gestorben",
+   "zeit": "2026-12-18T15:48:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Nach Kontrolle in Mönchengladbach",
+   "titel": "Mutmaßlicher Dealer in Rheindahlen festgenommen",
+   "zeit": "2026-12-18T15:40:41.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Bei Spaziergang in Mönchengladbach",
+   "titel": "Jugendliche werfen Böller auf Familie mit Hunden und Kindern",
+   "zeit": "2026-12-18T15:30:03.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Spende in Mönchengladbach",
+   "titel": "Neues Zuhause für zwei Steinkäuze im Tiergarten",
+   "zeit": "2026-12-18T15:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Liveticker zum Spiel",
+   "titel": "Borussia ist zum Kellerduell beim FC Schalke 04 zu Gast",
+   "zeit": "2026-12-18T14:44:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Heimsieg zum Abschluss",
+   "titel": "Borussia verabschiedet sich mit „klasse“-Leistung in die Winterpause",
+   "zeit": "2026-12-18T14:33:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kampf gegen invasive Art",
+   "titel": "Wie verbreitet ist die Asiatische Hornisse in Mönchengladbach?",
+   "zeit": "2026-12-18T14:27:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Viele Optionen für Gladbachs Trainer",
+   "titel": "Blessin freut sich über Positionsduelle und ein Luxusproblem vor dem Schalke-Spiel",
+   "zeit": "2026-12-18T14:23:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Gerüchte um Gladbachs früheren Finanzboss",
+   "titel": "Kehrt Stephan Schippers zu Borussia zurück?",
+   "zeit": "2026-12-18T11:34:00.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Nächste Bundesliga-Ansetzungen fix",
    "titel": "Gladbachs Heimderby steigt am Sonntag",
    "zeit": "2026-12-18T09:20:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Gladbach bangt um Hockey-Status",
-   "titel": "„Für Hockey ist es existenziell, bei Olympia dabei zu sein“",
-   "zeit": "2026-12-18T05:19:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Gruppe 2 Hallenstadtmeisterschaft",
-   "titel": "„Diese Gruppe verspricht vor allem stimmungsvoll zu werden“",
-   "zeit": "2026-12-18T05:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Krippenspiel-Probe in Mönchengladbach",
-   "titel": "Ein Oberengel mit To-do-Liste",
-   "zeit": "2026-12-18T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Großes Weihnachtssingen in Rheydt",
-   "titel": "„Die Stimmung ist toll, es ist wie eine Familie“",
-   "zeit": "2026-12-18T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Tiefgarage am Rheydter Markt ",
-   "titel": "Barrierefreier Zugang bleibt für Frau im Rollstuhl verschlossen – „das ist ein Unding“",
-   "zeit": "2026-12-18T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Spenden in Mönchengladbach",
-   "titel": "Löwenkinder bescheren der Insel Tobi ein Weihnachtswunder",
-   "zeit": "2026-12-18T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Nennen Sie uns Ihren Wunschspieler",
@@ -77,24 +95,6 @@
    "dach": "„Chance, sich neu aufzustellen“",
    "titel": "Wann erste Entscheidungen in Gladbachs Führungsetage zu erwarten sind",
    "zeit": "2026-12-16T16:37:51.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Gladbachs Training wird intensiver ",
-   "titel": "Sander fehlt weiterhin, Castrop hört früher auf, Kleindienst mit Turneinlage",
-   "zeit": "2026-12-16T13:58:41.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Wir werden nicht absteigen“",
-   "titel": "Was Kramer im Gladbacher Abstiegskampf optimistisch stimmt",
-   "zeit": "2026-12-16T05:30:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Start in die Schalke-Woche",
-   "titel": "Sander verpasst den Auftakt, Blessin formuliert deutliche Forderung an die Borussen",
-   "zeit": "2026-12-15T16:24:00.000Z",
    "quelle": "Borussia"
   }
  ]
