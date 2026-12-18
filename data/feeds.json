@@ -1,22 +1,46 @@
 {
- "stand": "2026-12-18T16:27:59.305Z",
+ "stand": "2026-12-18T20:46:29.627Z",
  "news": [
   {
-   "dach": "TV-Reporter im Gespräch",
-   "titel": "„Nicht mehr dafür gemacht“ – Kai Ebel blickt zwiegespalten aufs Formel-1-Aus bei RTL",
-   "zeit": "2026-12-18T16:10:00.000Z",
+   "dach": "Hintergründe zur Entscheidung des Senders",
+   "titel": "„Hatte es mir schon gedacht, ich bin ja nicht blöd“ – Kai Ebel übers Formel-1-Aus bei RTL",
+   "zeit": "2026-12-18T19:50:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Große Kreuzung in Mönchengladbach",
+   "titel": "20-jährige Radfahrerin stirbt nach Kollision mit einem Auto",
+   "zeit": "2026-12-18T19:45:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Aktion in Mönchengladbach",
+   "titel": "Lichterfahrt weckt Vorfreude auf Weihnachten",
+   "zeit": "2026-12-18T19:34:32.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Am Samstag beginnt das Turnier in der Jahnhalle – die Frauen starten",
+   "zeit": "2026-12-18T17:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gladbachs Krisengipfel",
+   "titel": "Mutmacher für Schalke – es gab dort einige schöne Siege",
+   "zeit": "2026-12-18T16:55:08.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Trickdiebstahl in Mönchengladbach-Rheindahlen",
+   "titel": "Falsche Wasserwerker stehlen 66-Jährigem Geld aus dem Portemonnaie",
+   "zeit": "2026-12-18T16:25:39.000Z",
    "quelle": "Mönchengladbach"
   },
   {
    "dach": "Krankenhaus in Mönchengladbach",
    "titel": "Kindernotaufnahme des „Eli“ schlägt Alarm – „unsere Teams arbeiten am Limit“",
    "zeit": "2026-12-18T16:08:59.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kreuzung in Gladbach gesperrt",
-   "titel": "20-Jährige bei Unfall auf der Fliethstraße gestorben",
-   "zeit": "2026-12-18T15:48:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -32,28 +56,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Spende in Mönchengladbach",
-   "titel": "Neues Zuhause für zwei Steinkäuze im Tiergarten",
-   "zeit": "2026-12-18T15:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Liveticker zum Spiel",
    "titel": "Borussia ist zum Kellerduell beim FC Schalke 04 zu Gast",
    "zeit": "2026-12-18T14:44:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Heimsieg zum Abschluss",
-   "titel": "Borussia verabschiedet sich mit „klasse“-Leistung in die Winterpause",
-   "zeit": "2026-12-18T14:33:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kampf gegen invasive Art",
-   "titel": "Wie verbreitet ist die Asiatische Hornisse in Mönchengladbach?",
-   "zeit": "2026-12-18T14:27:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Viele Optionen für Gladbachs Trainer",
@@ -89,12 +95,6 @@
    "dach": "Gladbachs Kleindienst und Schalkes Dzeko",
    "titel": "Wer taugt zum Sieger im „Heilsbringer“-Duell am Sonntag?",
    "zeit": "2026-12-17T05:00:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Chance, sich neu aufzustellen“",
-   "titel": "Wann erste Entscheidungen in Gladbachs Führungsetage zu erwarten sind",
-   "zeit": "2026-12-16T16:37:51.000Z",
    "quelle": "Borussia"
   }
  ]
