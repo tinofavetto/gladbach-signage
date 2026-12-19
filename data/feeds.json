@@ -1,28 +1,58 @@
 {
- "stand": "2026-12-18T20:46:29.627Z",
+ "stand": "2026-12-19T09:56:21.351Z",
  "news": [
+  {
+   "dach": "Krankenhaus in Mönchengladbach",
+   "titel": "Kindernotaufnahme des „Eli“ schlägt Alarm – „unsere Teams arbeiten am Limit“",
+   "zeit": "2026-12-19T09:04:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gruppe 3 Hallenstadtmeisterschaft",
+   "titel": "„ … das kann einer Mannschaft zum Verhängnis werden“",
+   "zeit": "2026-12-19T09:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Hintergründe zur Entscheidung des Senders",
    "titel": "„Hatte es mir schon gedacht, ich bin ja nicht blöd“ – Kai Ebel übers Formel-1-Aus bei RTL",
-   "zeit": "2026-12-18T19:50:00.000Z",
+   "zeit": "2026-12-19T08:06:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Große Kreuzung in Mönchengladbach",
-   "titel": "20-jährige Radfahrerin stirbt nach Kollision mit einem Auto",
-   "zeit": "2026-12-18T19:45:00.000Z",
+   "dach": "19. und 20. Dezember in Mönchengladbach",
+   "titel": "Winterzauber und Weihnachtscircus – die besten Tipps fürs Wochenende",
+   "zeit": "2026-12-19T07:11:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Aktion in Mönchengladbach",
-   "titel": "Lichterfahrt weckt Vorfreude auf Weihnachten",
-   "zeit": "2026-12-18T19:34:32.000Z",
+   "dach": "Jahresabschluss in Gummersbach",
+   "titel": "Korschenbroich will sich endgültig oben festsetzen",
+   "zeit": "2026-12-19T06:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Am Samstag beginnt das Turnier in der Jahnhalle – die Frauen starten",
-   "zeit": "2026-12-18T17:30:00.000Z",
+   "dach": "„Die Stirn bieten“",
+   "titel": "Blessin will die Atmosphäre auf Schalke stören",
+   "zeit": "2026-12-19T05:11:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Beim „WDR 2 Weihnachtswunder“ in Gladbach",
+   "titel": "Wie es für die Jugendlichen weitergeht, die auf Haus Westland tanzten",
+   "zeit": "2026-12-19T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Musiker aus Rheydt",
+   "titel": "Wie Paddy Boy Zimmermann Blues-Rock vom Feinsten auf die Bühne bringt",
+   "zeit": "2026-12-19T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Tagesausflug ab Mönchengladbach",
+   "titel": "Mit dem Nostalgiezug ins Hochsauerland",
+   "zeit": "2026-12-19T04:03:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -30,30 +60,6 @@
    "titel": "Mutmacher für Schalke – es gab dort einige schöne Siege",
    "zeit": "2026-12-18T16:55:08.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Trickdiebstahl in Mönchengladbach-Rheindahlen",
-   "titel": "Falsche Wasserwerker stehlen 66-Jährigem Geld aus dem Portemonnaie",
-   "zeit": "2026-12-18T16:25:39.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Krankenhaus in Mönchengladbach",
-   "titel": "Kindernotaufnahme des „Eli“ schlägt Alarm – „unsere Teams arbeiten am Limit“",
-   "zeit": "2026-12-18T16:08:59.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Nach Kontrolle in Mönchengladbach",
-   "titel": "Mutmaßlicher Dealer in Rheindahlen festgenommen",
-   "zeit": "2026-12-18T15:40:41.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Bei Spaziergang in Mönchengladbach",
-   "titel": "Jugendliche werfen Böller auf Familie mit Hunden und Kindern",
-   "zeit": "2026-12-18T15:30:03.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Liveticker zum Spiel",
@@ -89,12 +95,6 @@
    "dach": "„Es ist enorm wichtig“",
    "titel": "Blessins „Endspiele“ – so liefen sie bisher für Gladbachs Trainer",
    "zeit": "2026-12-17T09:04:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Gladbachs Kleindienst und Schalkes Dzeko",
-   "titel": "Wer taugt zum Sieger im „Heilsbringer“-Duell am Sonntag?",
-   "zeit": "2026-12-17T05:00:00.000Z",
    "quelle": "Borussia"
   }
  ]
