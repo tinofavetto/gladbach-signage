@@ -1,10 +1,40 @@
 {
- "stand": "2026-12-20T15:38:59.803Z",
+ "stand": "2026-12-20T19:53:31.207Z",
  "news": [
   {
+   "dach": "Liveticker zum Spiel",
+   "titel": "Kurz nach Wiederanpfiff – Kleindienst besorgt Borussia den Ausgleich auf Schalke",
+   "zeit": "2026-12-20T19:41:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
    "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "1. FC Mönchengladbach gewinnt Gruppe 1 – ab 19 Uhr gehts weiter",
-   "zeit": "2026-12-20T15:20:00.000Z",
+   "titel": "Gruppe 2 ohne Mennrath – wer zieht in die Endrunde ein? Jetzt live",
+   "zeit": "2026-12-20T18:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Stimmungsvoll in die Festtage starten",
+   "titel": "Noch Tickets für Weihnachtskonzert am Theater Mönchengladbach verfügbar",
+   "zeit": "2026-12-20T16:05:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hintergründe zur Entscheidung des Senders",
+   "titel": "„Hatte es mir schon gedacht, ich bin ja nicht blöd“ – Kai Ebel übers Formel-1-Aus bei RTL",
+   "zeit": "2026-12-20T16:03:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Akrobatik, Fontänen und ganz großer Zauber",
+   "titel": "So war die Premiere des Weihnachtscircus in Mönchengladbach",
+   "zeit": "2026-12-20T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Weihnachten 2026 in Mönchengladbach",
+   "titel": "Stadtverwaltung macht Ferien, Müllabfuhr kommt auch Heiligabend",
+   "zeit": "2026-12-20T15:32:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -23,30 +53,6 @@
    "dach": "„Richtig stolz auf die Mannschaft“",
    "titel": "TVK dank Aufholjagd zum späten Punktgewinn gegen Gelpe",
    "zeit": "2026-12-20T13:21:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Gruppe 2 der Männer – ab 19 Uhr im Livestream verfolgen",
-   "zeit": "2026-12-20T12:48:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Auf dem Schillerplatz in Mönchengladbach",
-   "titel": "„Weinachtsmarkt“ feiert Premiere – so kommt das Angebot an",
-   "zeit": "2026-12-20T12:37:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Bilanz auch für Mönchengladbach",
-   "titel": "Händler sind ernüchtert – und setzen Hoffnung in die letzten Tage vor dem Fest",
-   "zeit": "2026-12-20T12:01:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Galerie Löhrl in Mönchengladbach",
-   "titel": "Stephan Balkenhol zeigt neue Kunst – vom anonymen Kuss zum grob gehauenen Pegasus",
-   "zeit": "2026-12-20T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -77,12 +83,6 @@
    "dach": "Gladbachs Krisengipfel",
    "titel": "Mutmacher für Schalke – es gab dort einige schöne Siege",
    "zeit": "2026-12-18T16:55:08.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Liveticker zum Spiel",
-   "titel": "Borussia ist zum Kellerduell beim FC Schalke 04 zu Gast",
-   "zeit": "2026-12-18T14:44:00.000Z",
    "quelle": "Borussia"
   },
   {
