@@ -1,17 +1,59 @@
 {
- "stand": "2026-12-20T09:59:37.734Z",
+ "stand": "2026-12-20T15:38:59.803Z",
  "news": [
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "1. FC Mönchengladbach gewinnt Gruppe 1 – ab 19 Uhr gehts weiter",
+   "zeit": "2026-12-20T15:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gruppe 1 Hallenstadtmeisterschaft",
+   "titel": "Der 1. FC Mönchengladbach ohne Problem zum Sieg",
+   "zeit": "2026-12-20T15:12:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Sprung auf Nichtabstiegsplatz",
+   "titel": "Zwei Doppelpacker bringen Amern Erleichterung",
+   "zeit": "2026-12-20T15:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Richtig stolz auf die Mannschaft“",
+   "titel": "TVK dank Aufholjagd zum späten Punktgewinn gegen Gelpe",
+   "zeit": "2026-12-20T13:21:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Gruppe 2 der Männer – ab 19 Uhr im Livestream verfolgen",
+   "zeit": "2026-12-20T12:48:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Auf dem Schillerplatz in Mönchengladbach",
+   "titel": "„Weinachtsmarkt“ feiert Premiere – so kommt das Angebot an",
+   "zeit": "2026-12-20T12:37:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Bilanz auch für Mönchengladbach",
+   "titel": "Händler sind ernüchtert – und setzen Hoffnung in die letzten Tage vor dem Fest",
+   "zeit": "2026-12-20T12:01:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Galerie Löhrl in Mönchengladbach",
+   "titel": "Stephan Balkenhol zeigt neue Kunst – vom anonymen Kuss zum grob gehauenen Pegasus",
+   "zeit": "2026-12-20T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Gladbachs Analyse vor Weihnachten",
    "titel": "Optionen und Bedarf im Borussia-Kader – Was Schröder mit Blessin besprechen wird",
    "zeit": "2026-12-20T09:35:48.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "„Weihnachtswunder“-Vorfall in Mönchengladbach",
-   "titel": "So geht es für die „Tänzer“ auf Haus Westland weiter",
-   "zeit": "2026-12-20T09:31:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Die Aufgabe gegen Schalke",
@@ -20,52 +62,10 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Anwalt für Mietrecht",
-   "titel": "„Komischerweise nutzt kaum jemand diesen Tipp für die Heizkostenabrechung“",
-   "zeit": "2026-12-20T06:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Turnier der Frauen",
-   "titel": "Venn feiert erstmaligen Sieg der Stadtmeisterschaft",
-   "zeit": "2026-12-19T21:17:17.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Turnier in der Jahnhalle",
-   "titel": "Alle Spiele der Hallenstadtmeisterschaft Mönchengladbach im Livestream",
-   "zeit": "2026-12-19T17:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kurzfristige Absage",
-   "titel": "Warum Mennrath nicht an der Hallenstadtmeisterschaft teilnimmt",
-   "zeit": "2026-12-19T14:33:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Die drei sind Gold wert“",
    "titel": "Lieder, Schweers und Töpken sind wichtige Bausteine für Borussias U23",
    "zeit": "2026-12-19T12:26:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Reserve nicht gemeldet",
-   "titel": "Warum Borussia nicht an der Hallenstadtmeisterschaft der Frauen teilnimmt",
-   "zeit": "2026-12-19T11:27:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kolumne Mensch Gladbach",
-   "titel": "Das Wunder vor Haus Westland",
-   "zeit": "2026-12-19T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Krankenhaus in Mönchengladbach",
-   "titel": "Kindernotaufnahme des „Eli“ schlägt Alarm – „unsere Teams arbeiten am Limit“",
-   "zeit": "2026-12-19T09:04:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Die Stirn bieten“",
