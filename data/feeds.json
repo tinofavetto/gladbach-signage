@@ -1,11 +1,71 @@
 {
- "stand": "2026-12-20T23:17:37.112Z",
+ "stand": "2026-12-21T11:39:22.053Z",
  "news": [
+  {
+   "dach": "Nennen Sie uns Ihren Wunschspieler",
+   "titel": "Wen soll Borussia im Winter verpflichten?",
+   "zeit": "2026-12-21T11:10:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Gruppe 3 Hallenstadtmeisterschaft",
+   "titel": "„ … das kann einer Mannschaft zum Verhängnis werden“",
+   "zeit": "2026-12-21T10:09:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Gruppe 3 der Männer – ab 19 Uhr im Livestream verfolgen",
+   "zeit": "2026-12-21T10:02:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Am Montag spielt Gruppe 3 mit dem RSV – alles zum Turnier im Liveblog",
+   "zeit": "2026-12-21T09:32:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Leben selbst schwer gemacht“",
+   "titel": "K.o. in der Nachspielzeit – Borussia verliert gegen Potsdam",
+   "zeit": "2026-12-21T09:24:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Dieses Wappen verpflichtet“",
+   "titel": "Batz gibt sich kämpferisch und richtet einen Appell an das Team",
+   "zeit": "2026-12-21T08:13:42.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Akrobatik, Fontänen und ganz großer Zauber",
+   "titel": "So war die Premiere des Weihnachtscircus in Mönchengladbach",
+   "zeit": "2026-12-21T06:41:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "„In der Form noch nicht erlebt“",
    "titel": "Schröder bekennt sich zu Blessin, der Trainer verweist auf Schalke",
-   "zeit": "2026-12-20T22:38:39.000Z",
+   "zeit": "2026-12-21T06:09:00.000Z",
    "quelle": "Borussia"
+  },
+  {
+   "dach": "Erweiterung am Flughafen Mönchengladbach",
+   "titel": "Flugschule baut neuen Hangar mit 1500 Quadratmetern Fläche",
+   "zeit": "2026-12-21T05:19:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Waldnieler Straße in Mönchengladbach",
+   "titel": "Wichtige Pendlerstrecke zur A61 soll bald wieder frei sein",
+   "zeit": "2026-12-21T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Kurve kriegen“ in Mönchengladbach",
+   "titel": "„Am Ende kommen keine Bilderbuch-Biografien heraus“",
+   "zeit": "2026-12-21T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Borussia-Noten gegen Schalke",
@@ -20,58 +80,10 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Gruppe 2 Hallenstadtmeisterschaft",
-   "titel": "Torverhältnis entscheidet zwischen Lürrip und Polizei SV",
-   "zeit": "2026-12-20T20:20:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Liveticker zum Nachlesen",
    "titel": "Schalke gewinnt gegen Borussia mit 2:1",
    "zeit": "2026-12-20T20:20:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Lürrip gewinnt Gruppe 2 – alles zum Turnier im Liveblog",
-   "zeit": "2026-12-20T18:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Stimmungsvoll in die Festtage starten",
-   "titel": "Noch Tickets für Weihnachtskonzert am Theater Mönchengladbach verfügbar",
-   "zeit": "2026-12-20T16:05:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Hintergründe zur Entscheidung des Senders",
-   "titel": "„Hatte es mir schon gedacht, ich bin ja nicht blöd“ – Kai Ebel übers Formel-1-Aus bei RTL",
-   "zeit": "2026-12-20T16:03:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Akrobatik, Fontänen und ganz großer Zauber",
-   "titel": "So war die Premiere des Weihnachtscircus in Mönchengladbach",
-   "zeit": "2026-12-20T16:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Weihnachten 2026 in Mönchengladbach",
-   "titel": "Stadtverwaltung macht Ferien, Müllabfuhr kommt auch Heiligabend",
-   "zeit": "2026-12-20T15:32:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Gruppe 1 Hallenstadtmeisterschaft",
-   "titel": "Der 1. FC Mönchengladbach ohne Problem zum Sieg",
-   "zeit": "2026-12-20T15:12:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Sprung auf Nichtabstiegsplatz",
-   "titel": "Zwei Doppelpacker bringen Amern Erleichterung",
-   "zeit": "2026-12-20T15:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Gladbachs Analyse vor Weihnachten",
@@ -83,18 +95,6 @@
    "dach": "Die Aufgabe gegen Schalke",
    "titel": "Auf Gladbach wartet ein Duell mit Gemeinsamkeiten und krassen Gegensätzen",
    "zeit": "2026-12-20T08:13:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Die drei sind Gold wert“",
-   "titel": "Lieder, Schweers und Töpken sind wichtige Bausteine für Borussias U23",
-   "zeit": "2026-12-19T12:26:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Die Stirn bieten“",
-   "titel": "Blessin will die Atmosphäre auf Schalke stören",
-   "zeit": "2026-12-19T05:11:00.000Z",
    "quelle": "Borussia"
   }
  ]
