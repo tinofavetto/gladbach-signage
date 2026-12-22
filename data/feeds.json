@@ -1,59 +1,77 @@
 {
- "stand": "2026-12-22T11:15:38.954Z",
+ "stand": "2026-12-22T18:10:45.833Z",
  "news": [
   {
-   "dach": "Hockey-Nationalmannschaft",
-   "titel": "Zwei Gladbacher im „Sportteam des Jahres 2026“",
-   "zeit": "2026-12-22T11:00:00.000Z",
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Gruppe 4 der Männer – ab 19 Uhr im Livestream verfolgen",
+   "zeit": "2026-12-22T18:04:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Jahres-Spitzenazubi der IHK in Berlin geehrt",
-   "titel": "Der Beste macht jeden Tag seine Begrüßungsrunde",
-   "zeit": "2026-12-22T11:00:00.000Z",
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Mitfavorit Neuwerk geht in Gruppe 4 an den Start – alles zum Turnier im Liveblog",
+   "zeit": "2026-12-22T17:56:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Jubiläum in Mönchengladbach",
-   "titel": "50 Jahre MSG Speditionsgesellschaft in Neuwerk",
-   "zeit": "2026-12-22T11:00:00.000Z",
+   "dach": "20-Jährige in Mönchengladbach gestorben",
+   "titel": "Tödlicher Unfall – Radfahrerin fuhr bei roter Ampel über die Kreuzung",
+   "zeit": "2026-12-22T16:34:00.000Z",
    "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Prozess am Landgericht Mönchengladbach",
+   "titel": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen",
+   "zeit": "2026-12-22T16:25:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Quereinsteiger in Mönchengladbach",
+   "titel": "„Das Stereotyp vom faulen Lehrer ist Quatsch“",
+   "zeit": "2026-12-22T16:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Neuer Vertrag für Mittelfeldtalent",
+   "titel": "Nguefack ist ein wichtiger Baustein für Borussias Zukunft",
+   "zeit": "2026-12-22T16:03:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Fohlenfutter-Podcast",
+   "titel": "Der Schalke-Schock, Blessin und was noch die Hoffnung am Leben hält",
+   "zeit": "2026-12-22T15:45:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Flugschule MG Flyers",
+   "titel": "Das sind die neuen Pläne für den Flughafen Mönchengladbach",
+   "zeit": "2026-12-22T14:51:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "In Mönchengladbach ",
+   "titel": "„Almer Supermarkt“ eröffnet zweite Filiale innerhalb eines Monats",
+   "zeit": "2026-12-22T14:30:21.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Sperrung auf Höhe Neuwerk",
+   "titel": "Lkw steht nach Unfall auf der A52 bei Mönchengladbach quer",
+   "zeit": "2026-12-22T14:14:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hacks Jokereinsatz im Fokus",
+   "titel": "Das 1:2 auf Schalke zeigt den Haken bei Borussias Kadertiefe auf",
+   "zeit": "2026-12-22T11:53:22.000Z",
+   "quelle": "Borussia"
   },
   {
    "dach": "Team, Präsidium, Geschäftsführung",
    "titel": "Borussia wird sich verändern – und muss damit Zeichen setzen",
    "zeit": "2026-12-22T05:23:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Ex-Militärgelände wird umgebaut",
-   "titel": "„Ich war noch nie so gerne auf einem Lost Place“ – Millionen-Förderung für neues Busdepot",
-   "zeit": "2026-12-22T05:17:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Gruppe 4 Hallenstadtmeisterschaft",
-   "titel": "„Wenn die besten Jungs auflaufen, gehört Neuwerk zu den besten Teams“",
-   "zeit": "2026-12-22T04:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Stadtrat in Mönchengladbach",
-   "titel": "Oberbürgermeister spricht Ordnungsruf gegen AfD-Ratsherren aus",
-   "zeit": "2026-12-22T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "„Hochzeit auf den ersten Blick“",
-   "titel": "Mönchengladbacherin sucht bei Sat.1 ihren Partner fürs Leben",
-   "zeit": "2026-12-22T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Quereinsteiger in Mönchengladbach",
-   "titel": "„Das Stereotyp vom faulen Lehrer ist Quatsch“",
-   "zeit": "2026-12-22T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Das war sicherlich ein Brett“",
@@ -77,24 +95,6 @@
    "dach": "Nennen Sie uns Ihren Wunschspieler",
    "titel": "Wen soll Borussia im Winter verpflichten?",
    "zeit": "2026-12-21T11:10:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Dieses Wappen verpflichtet“",
-   "titel": "Batz gibt sich kämpferisch und richtet einen Appell an das Team",
-   "zeit": "2026-12-21T08:13:42.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„In der Form noch nicht erlebt“",
-   "titel": "Schröder bekennt sich zu Blessin, der Trainer verweist auf Schalke",
-   "zeit": "2026-12-21T06:09:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Borussia-Noten gegen Schalke",
-   "titel": "Kleindiensts Steigerung und gute Joker reichen nicht – Unglücksrabe Leszczynski",
-   "zeit": "2026-12-20T20:38:38.000Z",
    "quelle": "Borussia"
   }
  ]
