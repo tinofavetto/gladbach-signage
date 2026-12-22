@@ -1,46 +1,58 @@
 {
- "stand": "2026-12-22T02:38:03.988Z",
+ "stand": "2026-12-22T11:15:38.954Z",
  "news": [
   {
-   "dach": "Ungeschlagen durch die Gruppe",
-   "titel": "Bezirksligist düpiert – SV Schelsen zieht sensationell in die Endrunde ein",
-   "zeit": "2026-12-21T20:50:05.000Z",
+   "dach": "Hockey-Nationalmannschaft",
+   "titel": "Zwei Gladbacher im „Sportteam des Jahres 2026“",
+   "zeit": "2026-12-22T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Anonyme Hilfe in Mönchengladbach",
-   "titel": "„Schwere Gespräche können auch mit einem Lachen enden“",
-   "zeit": "2026-12-21T18:08:00.000Z",
+   "dach": "Jahres-Spitzenazubi der IHK in Berlin geehrt",
+   "titel": "Der Beste macht jeden Tag seine Begrüßungsrunde",
+   "zeit": "2026-12-22T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "SV Schelsen zieht in die Endrunde ein  – alles zum Turnier im Liveblog",
-   "zeit": "2026-12-21T17:56:00.000Z",
+   "dach": "Jubiläum in Mönchengladbach",
+   "titel": "50 Jahre MSG Speditionsgesellschaft in Neuwerk",
+   "zeit": "2026-12-22T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Veranstaltungstipps in Mönchengladbach",
-   "titel": "Winterzauber, Kino und Partys zwischen den Jahren",
-   "zeit": "2026-12-21T17:50:00.000Z",
+   "dach": "Team, Präsidium, Geschäftsführung",
+   "titel": "Borussia wird sich verändern – und muss damit Zeichen setzen",
+   "zeit": "2026-12-22T05:23:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Ex-Militärgelände wird umgebaut",
+   "titel": "„Ich war noch nie so gerne auf einem Lost Place“ – Millionen-Förderung für neues Busdepot",
+   "zeit": "2026-12-22T05:17:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Erweiterung am Flughafen Mönchengladbach",
-   "titel": "Flugschule baut neuen Hangar mit 1500 Quadratmetern Fläche",
-   "zeit": "2026-12-21T16:30:00.000Z",
+   "dach": "Gruppe 4 Hallenstadtmeisterschaft",
+   "titel": "„Wenn die besten Jungs auflaufen, gehört Neuwerk zu den besten Teams“",
+   "zeit": "2026-12-22T04:30:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Anwalt für Mietrecht",
-   "titel": "„Komischerweise nutzt kaum jemand diesen Tipp für die Heizkostenabrechung“",
-   "zeit": "2026-12-21T16:25:00.000Z",
+   "dach": "Stadtrat in Mönchengladbach",
+   "titel": "Oberbürgermeister spricht Ordnungsruf gegen AfD-Ratsherren aus",
+   "zeit": "2026-12-22T04:10:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Akrobatik, Fontänen und ganz großer Zauber",
-   "titel": "So war die Premiere des Weihnachtscircus in Mönchengladbach",
-   "zeit": "2026-12-21T16:20:00.000Z",
+   "dach": "„Hochzeit auf den ersten Blick“",
+   "titel": "Mönchengladbacherin sucht bei Sat.1 ihren Partner fürs Leben",
+   "zeit": "2026-12-22T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Quereinsteiger in Mönchengladbach",
+   "titel": "„Das Stereotyp vom faulen Lehrer ist Quatsch“",
+   "zeit": "2026-12-22T04:10:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -54,12 +66,6 @@
    "titel": "Schalke feiert Ayhan nach Last-Minute-Sieg – Sportchef kündigt Wintertransfers an",
    "zeit": "2026-12-21T15:25:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "„Hilft uns nicht weiter“",
-   "titel": "TV Lobberich verbringt Weihnachten im Tabellenkeller",
-   "zeit": "2026-12-21T15:21:44.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Erkenntnis des Schalke-Spiels",
@@ -89,12 +95,6 @@
    "dach": "Borussia-Noten gegen Schalke",
    "titel": "Kleindiensts Steigerung und gute Joker reichen nicht – Unglücksrabe Leszczynski",
    "zeit": "2026-12-20T20:38:38.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Kleindienst-Tor reicht nicht",
-   "titel": "Borussia verliert in letzter Sekunde auf Schalke",
-   "zeit": "2026-12-20T20:30:00.000Z",
    "quelle": "Borussia"
   }
  ]
