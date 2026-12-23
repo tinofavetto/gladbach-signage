@@ -1,40 +1,64 @@
 {
- "stand": "2026-12-22T23:28:55.797Z",
+ "stand": "2026-12-23T11:19:32.514Z",
  "news": [
   {
-   "dach": "Hallenstadtmeisterschaft Gruppe 4",
-   "titel": "Erst minimalistisch, dann in Torlaune – Neuwerk zieht in Endrunde ein",
-   "zeit": "2026-12-22T20:52:59.000Z",
+   "dach": "Spieler, Trainer, Manager",
+   "titel": "Borussias Situation zur Winterpause – Ihre Meinung ist gefragt",
+   "zeit": "2026-12-23T11:14:58.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Rewe Esch in Mönchengladbach",
+   "titel": "Supermarkt verzichtet auf Böller-Verkauf – „ein schöner Silvesterabend geht auch ohne Knallerei“",
+   "zeit": "2026-12-23T11:02:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Gruppe 4 der Männer – ab 19 Uhr im Livestream verfolgen",
-   "zeit": "2026-12-22T18:04:00.000Z",
+   "dach": "Notfallmedizin in Mönchengladbach",
+   "titel": "Vom Wettlauf gegen die Zeit im Rettungswagen",
+   "zeit": "2026-12-23T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Mitfavorit Neuwerk geht in Gruppe 4 an den Start – alles zum Turnier im Liveblog",
-   "zeit": "2026-12-22T17:56:00.000Z",
+   "dach": "Posse in Mönchengladbach",
+   "titel": "E-Ladesäule soll direkt vor Kita gebaut werden – bis sich Eltern beschweren",
+   "zeit": "2026-12-23T05:17:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "20-Jährige in Mönchengladbach gestorben",
-   "titel": "Tödlicher Unfall – Radfahrerin fuhr bei roter Ampel über die Kreuzung",
-   "zeit": "2026-12-22T16:34:00.000Z",
+   "dach": "Am unteren Limit angekommen",
+   "titel": "Ist Borussia noch zu retten? Mainz als letzter Mutmacher",
+   "zeit": "2026-12-23T05:04:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Wickrathhahn im Aufstiegskampf",
+   "titel": "„Haben bewiesen, dass wir wieder aufstehen können“",
+   "zeit": "2026-12-23T04:30:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Prozess am Landgericht Mönchengladbach",
-   "titel": "Nach Taxi-Diebstahl – 24-Jähriger darf mit Vater nach Rumänien heimreisen",
-   "zeit": "2026-12-22T16:25:00.000Z",
+   "dach": "Halle voller Spannung",
+   "titel": "Mönchengladbacher Schulen messen sich in Tischtennis-Turnier",
+   "zeit": "2026-12-23T04:10:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Quereinsteiger in Mönchengladbach",
-   "titel": "„Das Stereotyp vom faulen Lehrer ist Quatsch“",
-   "zeit": "2026-12-22T16:20:00.000Z",
+   "dach": "Schnitzeljagd, Bierspezialitäten und Grenzüberschreitung ",
+   "titel": "Diese Genussfestivals kommen 2027 nach Mönchengladbach",
+   "zeit": "2026-12-23T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Mönchengladbachs Partnerstadt",
+   "titel": "Roermonds Bürgermeisterin zu Weihnachten und was über Grenzen hinweg verbindet",
+   "zeit": "2026-12-23T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Am Landgericht Mönchengladbach",
+   "titel": "Das Ende des Apotheker-Prozesses rückt näher",
+   "zeit": "2026-12-23T04:06:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -48,18 +72,6 @@
    "titel": "Der Schalke-Schock, Blessin und was noch die Hoffnung am Leben hält",
    "zeit": "2026-12-22T15:45:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Flugschule MG Flyers",
-   "titel": "Das sind die neuen Pläne für den Flughafen Mönchengladbach",
-   "zeit": "2026-12-22T14:51:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "In Mönchengladbach ",
-   "titel": "„Almer Supermarkt“ eröffnet zweite Filiale innerhalb eines Monats",
-   "zeit": "2026-12-22T14:30:21.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Hacks Jokereinsatz im Fokus",
@@ -83,18 +95,6 @@
    "dach": "Lange Nacht und Kopfnuss als Belohnung",
    "titel": "Schalke feiert Ayhan nach Last-Minute-Sieg – Sportchef kündigt Wintertransfers an",
    "zeit": "2026-12-21T15:25:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Erkenntnis des Schalke-Spiels",
-   "titel": "Mohya und Kleindienst allein reichen nicht für die Rettung",
-   "zeit": "2026-12-21T12:34:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Nennen Sie uns Ihren Wunschspieler",
-   "titel": "Wen soll Borussia im Winter verpflichten?",
-   "zeit": "2026-12-21T11:10:00.000Z",
    "quelle": "Borussia"
   }
  ]
