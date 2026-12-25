@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-25T11:25:32.433Z",
+ "stand": "2026-12-25T17:54:27.631Z",
  "news": [
+  {
+   "dach": "Wie ein Obdachloser eine Wohnung bekam",
+   "titel": "„Ich kann endlich nach Hause kommen, wann ich will“",
+   "zeit": "2026-12-25T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Veranstaltungstipps in Mönchengladbach",
+   "titel": "Winterlichter, Kino und Partys zwischen den Jahren",
+   "zeit": "2026-12-25T15:32:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gruppe 5 Hallenstadtmeisterschaft",
+   "titel": "„Bei Odenkirchen einen Kader zu bestimmen, wird nicht leicht“",
+   "zeit": "2026-12-25T14:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kader, Bosse, Grundordnung und mehr",
+   "titel": "Diese Pläne sind bei Borussia alle nicht aufgegangen",
+   "zeit": "2026-12-25T12:02:00.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Ehepaar aus Mönchengladbach",
    "titel": "Sie heirateten an Weihnachten vor 50 Jahren – „da hatte jeder frei“",
@@ -44,24 +68,6 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Tim Wolters bei der Darts-WM",
-   "titel": "„Es ist wirklich super entspannt, mit Elmar zu arbeiten“",
-   "zeit": "2026-12-24T11:44:50.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Diebstahl in Mönchengladbach",
-   "titel": "Einbrecher stehlen kurz vor Weihnachten Playstation 5 aus Jugendzentrum",
-   "zeit": "2026-12-24T08:53:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Verkehrsunfall in Mönchengladbach",
-   "titel": "Auto fuhr frontal in Linienbus",
-   "zeit": "2026-12-24T07:58:52.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "„Bin bereit“",
    "titel": "Kehrt Gladbachs Ex-Coach Polanski schon bald auf die Trainerbank zurück?",
    "zeit": "2026-12-23T14:09:00.000Z",
@@ -89,12 +95,6 @@
    "dach": "Fohlenfutter-Podcast",
    "titel": "Der Schalke-Schock, Blessin und was noch die Hoffnung am Leben hält",
    "zeit": "2026-12-22T15:45:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Hacks Jokereinsatz im Fokus",
-   "titel": "Das 1:2 auf Schalke zeigt den Haken bei Borussias Kadertiefe auf",
-   "zeit": "2026-12-22T11:53:22.000Z",
    "quelle": "Borussia"
   }
  ]
