@@ -1,10 +1,34 @@
 {
- "stand": "2026-12-25T17:54:27.631Z",
+ "stand": "2026-12-26T10:53:14.298Z",
  "news": [
   {
-   "dach": "Wie ein Obdachloser eine Wohnung bekam",
+   "dach": "Unfall in Mönchengladbach-Wickrathhahn",
+   "titel": "Regionalbahn kollidiert mit Auto auf Bahnübergang",
+   "zeit": "2026-12-26T10:04:43.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Weihnachtszeugnis",
+   "titel": "Viele Enttäuschungen und nur zwei Lichtblicke bei Borussia",
+   "zeit": "2026-12-26T08:41:45.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Nach Obdachlosigkeit in Mönchengladbach",
    "titel": "„Ich kann endlich nach Hause kommen, wann ich will“",
-   "zeit": "2026-12-25T16:00:00.000Z",
+   "zeit": "2026-12-26T07:12:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Goldene Hochzeit in Mönchengladbach ",
+   "titel": "„40 Jahre hat Helga mir den Rücken freigehalten – jetzt bin ich dran“",
+   "zeit": "2026-12-26T06:19:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Kampf um den Klassenerhalt",
+   "titel": "SC Viersen-Rahser verstärkt sich mit fünf Neuzugängen",
+   "zeit": "2026-12-26T04:30:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -44,28 +68,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "„Herber Verlust für uns“",
-   "titel": "Überraschungswechsel – MSV Mönchengladbach holt erfolgreichen A-Liga-Torjäger",
-   "zeit": "2026-12-25T04:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Suche für den Winter läuft",
    "titel": "Die Transfer-Wünsche der Gladbach-Fans",
    "zeit": "2026-12-24T13:31:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Psychologin aus Mönchengladbach gibt Tipps",
-   "titel": "Wie sich Streit an Weihnachten verhindern lässt",
-   "zeit": "2026-12-24T12:49:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Aus Metall, Kunststoff und Harz",
-   "titel": "In Mönchengladbach werden Flugzeugteile 3D-gedruckt",
-   "zeit": "2026-12-24T12:46:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Bin bereit“",
@@ -89,12 +95,6 @@
    "dach": "Neuer Vertrag für Mittelfeldtalent",
    "titel": "Nguefack ist ein wichtiger Baustein für Borussias Zukunft",
    "zeit": "2026-12-22T16:03:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Fohlenfutter-Podcast",
-   "titel": "Der Schalke-Schock, Blessin und was noch die Hoffnung am Leben hält",
-   "zeit": "2026-12-22T15:45:00.000Z",
    "quelle": "Borussia"
   }
  ]
