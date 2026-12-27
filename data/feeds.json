@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-27T11:01:42.516Z",
+ "stand": "2026-12-27T17:29:04.011Z",
  "news": [
+  {
+   "dach": "Hilfe für Obdachlose",
+   "titel": "„Es gibt in Mönchengladbach viele tolle Hilfsangebote, doch die kannte ich nicht\"",
+   "zeit": "2026-12-27T16:52:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Leben mit Frühchen",
+   "titel": "Familie Müller bleibt trotz zweier Extrem-Frühchen zuversichtlich",
+   "zeit": "2026-12-27T16:22:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Riesige Einnahmen verpasst",
+   "titel": "Borussias Kampf um Mohya – und gegen das Marktwert-Trauma",
+   "zeit": "2026-12-27T14:06:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "„Stress, Angst und Verunsicherung“",
+   "titel": "Was Silvester für Tiere bedeutet – und worum das Tierheim jetzt bittet",
+   "zeit": "2026-12-27T12:37:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Spezielle Station in Mönchengladbach",
    "titel": "Pflegebedürftig, aber zu jung fürs Altersheim – und dann?",
@@ -14,7 +38,7 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Unfall in Mönchengladbach-Wickrathhahn",
+   "dach": "Unfall in Mönchengladbach ",
    "titel": "Regionalbahn schleift Auto mit — Zugverkehr weiter gestört",
    "zeit": "2026-12-27T10:37:00.000Z",
    "quelle": "Mönchengladbach"
@@ -38,28 +62,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Am Sonntag spielt ab 19 Uhr Gruppe 5 – alles zum Turnier im Liveblog",
-   "zeit": "2026-12-27T08:33:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Neue sportliche Leitung",
-   "titel": "Dieses Quartett führt den TV Korschenbroich in Zukunft",
-   "zeit": "2026-12-27T04:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Erinnerungen an 1998/99",
    "titel": "Borussia könnte ihre schlimmste Saison mehrmals unterbieten",
    "zeit": "2026-12-26T16:48:28.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Fazit zur Winterpause",
-   "titel": "Verletzungssorgen bremsen den Aufsteiger ASV Süchteln aus",
-   "zeit": "2026-12-26T14:30:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Weihnachtszeugnis",
@@ -89,12 +95,6 @@
    "dach": "„Bin bereit“",
    "titel": "Kehrt Gladbachs Ex-Coach Polanski schon bald auf die Trainerbank zurück?",
    "zeit": "2026-12-23T14:09:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Fan-Umfrage",
-   "titel": "Borussias Situation zur Winterpause – Ihre Meinung ist gefragt",
-   "zeit": "2026-12-23T11:14:58.000Z",
    "quelle": "Borussia"
   }
  ]
