@@ -1,6 +1,54 @@
 {
- "stand": "2026-12-26T20:43:29.438Z",
+ "stand": "2026-12-27T11:01:42.516Z",
  "news": [
+  {
+   "dach": "Spezielle Station in Mönchengladbach",
+   "titel": "Pflegebedürftig, aber zu jung fürs Altersheim – und dann?",
+   "zeit": "2026-12-27T10:39:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Cinque, Van Laack und Co.",
+   "titel": "Diese Outlets locken Shopping-Fans nach Mönchengladbach",
+   "zeit": "2026-12-27T10:38:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Unfall in Mönchengladbach-Wickrathhahn",
+   "titel": "Regionalbahn schleift Auto mit — Zugverkehr weiter gestört",
+   "zeit": "2026-12-27T10:37:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Klassik, Jazz und Orgel in Mönchengladbach",
+   "titel": "Mit Livemusik ins neue Jahr – das sind die Silvester- und Neujahrskonzerte",
+   "zeit": "2026-12-27T10:35:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Hervorragend für ihre Entwicklung“",
+   "titel": "Gladbachs U19-Talente Spahic, van Lipzig und Schiffer wachsen an ihren Führungsrollen",
+   "zeit": "2026-12-27T08:59:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Gruppe 5 der Männer – ab 19 Uhr im Livestream verfolgen",
+   "zeit": "2026-12-27T08:42:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Am Sonntag spielt ab 19 Uhr Gruppe 5 – alles zum Turnier im Liveblog",
+   "zeit": "2026-12-27T08:33:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Neue sportliche Leitung",
+   "titel": "Dieses Quartett führt den TV Korschenbroich in Zukunft",
+   "zeit": "2026-12-27T04:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Erinnerungen an 1998/99",
    "titel": "Borussia könnte ihre schlimmste Saison mehrmals unterbieten",
@@ -14,52 +62,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Sehr viel Handwerk und ein Hauch von Magie",
-   "titel": "Wie im Kunstkabinett Vischer alte Schätze neuen Glanz erhalten",
-   "zeit": "2026-12-26T12:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Anwalt für Mietrecht",
-   "titel": "„Komischerweise nutzt kaum jemand diesen Tipp für die Heizkostenabrechung“",
-   "zeit": "2026-12-26T11:20:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Klassik, Jazz und Orgel in Mönchengladbach",
-   "titel": "Mit Livemusik ins neue Jahr – Das sind die Silvester- und Neujahrskonzerte",
-   "zeit": "2026-12-26T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Unfall in Mönchengladbach-Wickrathhahn",
-   "titel": "Regionalbahn kollidiert mit Auto auf Bahnübergang",
-   "zeit": "2026-12-26T10:04:43.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Weihnachtszeugnis",
    "titel": "Viele Enttäuschungen und nur zwei Lichtblicke bei Borussia",
    "zeit": "2026-12-26T08:41:45.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Nach Obdachlosigkeit in Mönchengladbach",
-   "titel": "„Ich kann endlich nach Hause kommen, wann ich will“",
-   "zeit": "2026-12-26T07:12:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Goldene Hochzeit in Mönchengladbach ",
-   "titel": "„40 Jahre hat Helga mir den Rücken freigehalten – jetzt bin ich dran“",
-   "zeit": "2026-12-26T06:19:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kampf um den Klassenerhalt",
-   "titel": "SC Viersen-Rahser verstärkt sich mit fünf Neuzugängen",
-   "zeit": "2026-12-26T04:30:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Kader, Bosse, Grundordnung und mehr",
@@ -89,12 +95,6 @@
    "dach": "Fan-Umfrage",
    "titel": "Borussias Situation zur Winterpause – Ihre Meinung ist gefragt",
    "zeit": "2026-12-23T11:14:58.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Am unteren Limit angekommen",
-   "titel": "Ist Borussia noch zu retten? Mainz als letzter Mutmacher",
-   "zeit": "2026-12-23T05:04:00.000Z",
    "quelle": "Borussia"
   }
  ]
