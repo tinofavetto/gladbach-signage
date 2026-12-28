@@ -1,10 +1,58 @@
 {
- "stand": "2026-12-27T21:34:22.825Z",
+ "stand": "2026-12-28T12:55:25.091Z",
  "news": [
   {
-   "dach": "Hallenstadtmeisterschaft",
-   "titel": "Odenkirchen dominiert Gruppe 5 – große Spannung um Platz zwei",
-   "zeit": "2026-12-27T20:27:00.000Z",
+   "dach": "Gruppe 6 Hallenstadtmeisterschaft",
+   "titel": "„Früher gab es eine größere Anzahl guter und sehr guter Spieler“",
+   "zeit": "2026-12-28T12:43:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Start ab 3. Januar",
+   "titel": "Das sind die Termine der Hallenturniere im Kreis Viersen",
+   "zeit": "2026-12-28T12:42:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Mönchengladbacher Altstadt",
+   "titel": "49-Jähriger bekommt Kopfstoß und wird ausgeraubt",
+   "zeit": "2026-12-28T12:02:15.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Rückblick in Mönchengladbach",
+   "titel": "Die Schlagzeilen des Jahres 2026",
+   "zeit": "2026-12-28T11:02:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Schwerverletzte in Mönchengladbach",
+   "titel": "50-Jährige stürzt mit gestohlenem E-Scooter",
+   "zeit": "2026-12-28T10:56:06.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Mehrfamilienhaus in Mönchengladbach",
+   "titel": "Feuerwehr-Einsatz wegen brennendem Adventskranz",
+   "zeit": "2026-12-28T10:53:14.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Porträt eines Mönchengladbachers",
+   "titel": "Wie ein Obdachloser eine Wohnung bekommen hat",
+   "zeit": "2026-12-28T09:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Klinsmann im Interview",
+   "titel": "„Berti Vogts hat mir in allen Phasen meiner Karriere viel gegeben“",
+   "zeit": "2026-12-28T05:21:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Alle Infos für Mönchengladbacher",
+   "titel": "Wie Einsatzkräfte sich für Silvester wappnen und wo geböllert werden darf",
+   "zeit": "2026-12-28T05:19:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -12,48 +60,6 @@
    "titel": "Borussia kämpft bei Mohya auch gegen das Marktwert-Trauma",
    "zeit": "2026-12-27T18:39:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "Odenkirchen kämpft um Gruppensieg  – alles zum Turnier im Liveblog",
-   "zeit": "2026-12-27T17:52:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Gruppe 6 Hallenstadtmeisterschaft",
-   "titel": "„Früher gab es eine größere Anzahl guter und sehr guter Spieler“",
-   "zeit": "2026-12-27T17:29:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Hilfe für Obdachlose",
-   "titel": "„Es gibt in Mönchengladbach viele tolle Hilfsangebote, doch die kannte ich nicht\"",
-   "zeit": "2026-12-27T16:52:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Leben mit Frühchen",
-   "titel": "Familie Müller bleibt trotz zweier Extrem-Frühchen zuversichtlich",
-   "zeit": "2026-12-27T16:22:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "„Stress, Angst und Verunsicherung“",
-   "titel": "Was Silvester für Tiere bedeutet – und worum das Tierheim jetzt bittet",
-   "zeit": "2026-12-27T12:37:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Spezielle Station in Mönchengladbach",
-   "titel": "Pflegebedürftig, aber zu jung fürs Altersheim – und dann?",
-   "zeit": "2026-12-27T10:39:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Cinque, Van Laack und Co.",
-   "titel": "Diese Outlets locken Shopping-Fans nach Mönchengladbach",
-   "zeit": "2026-12-27T10:38:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "„Hervorragend für ihre Entwicklung“",
@@ -89,12 +95,6 @@
    "dach": "Suche für den Winter läuft",
    "titel": "Die Transfer-Wünsche der Gladbach-Fans",
    "zeit": "2026-12-24T13:31:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Bin bereit“",
-   "titel": "Kehrt Gladbachs Ex-Coach Polanski schon bald auf die Trainerbank zurück?",
-   "zeit": "2026-12-23T14:09:00.000Z",
    "quelle": "Borussia"
   }
  ]
