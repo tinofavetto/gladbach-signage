@@ -1,6 +1,30 @@
 {
- "stand": "2026-12-29T12:13:25.653Z",
+ "stand": "2026-12-29T20:21:18.511Z",
  "news": [
+  {
+   "dach": "Nach Schröders Ansage",
+   "titel": "Gladbach-Trainer Blessin braucht jetzt eine klare Kaderkante",
+   "zeit": "2026-12-29T16:14:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "„Mod’s Hair“ in Mönchengladbach",
+   "titel": "Friseursalon nahe des Alten Marktes durch Brandstiftung beschädigt",
+   "zeit": "2026-12-29T14:46:04.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Nahe Mönchengladbach-Hardt",
+   "titel": "Verfolgungsjagd auf der A61 – 23-jähriger flieht mit 180 Stundenkilometern",
+   "zeit": "2026-12-29T14:42:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "In Mönchengladbach-Giesenkirchen",
+   "titel": "Unbekannte sprengen Zigarettenautomaten",
+   "zeit": "2026-12-29T13:15:42.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Borussia-Barometer",
    "titel": "Klares Fan-Votum zu Schröder und Bonhof, Uneinigkeit bei Kleindienst",
@@ -56,24 +80,6 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Mitteilungen in Mönchengladbach",
-   "titel": "Stadt versendet Grundsteuerbescheide ab 6. Januar",
-   "zeit": "2026-12-29T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kritik an Arbeitsbedingungen in Mönchengladbach",
-   "titel": "Nach Busfahrer-Brandbrief – jetzt äußert sich der Betriebsrat",
-   "zeit": "2026-12-29T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Gruppe 6 Hallenstadtmeisterschaft",
-   "titel": "Wickrath ohne Mühe – der Rest liefert sich hitzige Duelle um Platz zwei",
-   "zeit": "2026-12-28T21:11:38.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Kein Bundesligist so sehr im Minus",
    "titel": "Gladbach ist schlecht, aber kommt auch zu schlecht weg",
    "zeit": "2026-12-28T19:07:00.000Z",
@@ -89,12 +95,6 @@
    "dach": "Potenzial zu oft nicht ausgeschöpft",
    "titel": "Borussia kämpft bei Mohya auch gegen das Marktwert-Trauma",
    "zeit": "2026-12-27T18:39:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Hervorragend für ihre Entwicklung“",
-   "titel": "Gladbachs U19-Talente Spahic, van Lipzig und Schiffer wachsen an ihren Führungsrollen",
-   "zeit": "2026-12-27T08:59:00.000Z",
    "quelle": "Borussia"
   }
  ]
