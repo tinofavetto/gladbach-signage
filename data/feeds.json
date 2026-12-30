@@ -1,6 +1,78 @@
 {
- "stand": "2026-12-29T20:21:18.511Z",
+ "stand": "2026-12-30T11:41:49.649Z",
  "news": [
+  {
+   "dach": "Die Abgänge des Sommers",
+   "titel": "Wer fehlt Borussia am meisten? Elvedi auf Platz eins",
+   "zeit": "2026-12-30T11:23:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Armut in Mönchengladbach",
+   "titel": "Gespräch mit „Gänsehaut unter meinem Pullover“",
+   "zeit": "2026-12-30T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Im TV und Stream",
+   "titel": "Borussia Mönchengladbach gegen den SC Paderborn – hier können Fans die Partie live sehen",
+   "zeit": "2026-12-30T10:04:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Borussia-Barometer",
+   "titel": "Klares Fan-Votum zu Schröder und Bonhof, Uneinigkeit bei Kleindienst",
+   "zeit": "2026-12-30T09:55:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Jürgen Klinsmann im Interview",
+   "titel": "„Berti Vogts hat mir in allen Phasen meiner Karriere viel gegeben“",
+   "zeit": "2026-12-30T08:53:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Netzer gratuliert Vogts zum 80. Geburtstag",
+   "titel": "„Berti ist eine der größten Persönlichkeiten des deutschen Fußballs“",
+   "zeit": "2026-12-30T08:40:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Ein Rückkehrer und ein Offensivspieler",
+   "titel": "Nettetal präsentiert zwei Neuzugänge",
+   "zeit": "2026-12-30T06:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Auto von Mann aus Niederkrüchten verschollen",
+   "titel": "Opa parkt sein Auto – fieberhafte Suche in den Straßen von Mönchengladbach",
+   "zeit": "2026-12-30T05:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Die Seele des Klubs“",
+   "titel": "Berti Vogts wird 80 – er ist der Ur-Borusse",
+   "zeit": "2026-12-30T05:06:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Kliniken Maria Hilf Mönchengladbach ",
+   "titel": "Nach 21 Jahren – Chefarztwechsel in der Klinik für Urologie",
+   "zeit": "2026-12-30T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Filialschließung zum Jahresende",
+   "titel": "„Das ist so schade“ – Moderiese „P&C“ verabschiedet sich aus Gladbach",
+   "zeit": "2026-12-30T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ehemaliges Klinik-Gelände in Mönchengladbach",
+   "titel": "Projekt von Schleiff auf Maria-Hilf-Areal für Preis nominiert",
+   "zeit": "2026-12-30T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Nach Schröders Ansage",
    "titel": "Gladbach-Trainer Blessin braucht jetzt eine klare Kaderkante",
@@ -20,81 +92,9 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "In Mönchengladbach-Giesenkirchen",
-   "titel": "Unbekannte sprengen Zigarettenautomaten",
-   "zeit": "2026-12-29T13:15:42.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Borussia-Barometer",
-   "titel": "Klares Fan-Votum zu Schröder und Bonhof, Uneinigkeit bei Kleindienst",
-   "zeit": "2026-12-29T12:08:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
    "dach": "Einziges Spiel vor dem Restart",
    "titel": "Borussia testet gegen Konkurrenten im Abstiegskampf",
    "zeit": "2026-12-29T12:05:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Partys und Konzerte",
-   "titel": "Diese Veranstaltungen gibt es an Silvester in Mönchengladbach",
-   "zeit": "2026-12-29T11:02:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Das war die Hinrunde des TV Korschenbroich",
-   "titel": "Trotz schwieriger Ausgangslage oben dabei",
-   "zeit": "2026-12-29T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Investition in Mönchengladbach",
-   "titel": "Neues Zehn-Millionen-Bürohaus im Nordpark",
-   "zeit": "2026-12-29T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Jürgen Klinsmann im Interview",
-   "titel": "„Berti Vogts hat mir in allen Phasen meiner Karriere viel gegeben“",
-   "zeit": "2026-12-29T08:59:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Schwalmtal-Meisterschaft",
-   "titel": "Sechs Teams, ein Titel und eine Frage nach dem Termin",
-   "zeit": "2026-12-29T07:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Netzer gratuliert Vogts zum 80. Geburtstag",
-   "titel": "„Berti ist eine der größten Persönlichkeiten des deutschen Fußballs“",
-   "zeit": "2026-12-29T05:22:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Wirtschaft in Mönchengladbach",
-   "titel": "IHK mahnt Reformen in der Strukturkrise an",
-   "zeit": "2026-12-29T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Kein Bundesligist so sehr im Minus",
-   "titel": "Gladbach ist schlecht, aber kommt auch zu schlecht weg",
-   "zeit": "2026-12-28T19:07:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Fohlenfutter-Podcast",
-   "titel": "Überall Ungewissheit und die Frage: Wie ist Borussia noch zu retten?",
-   "zeit": "2026-12-28T13:03:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Potenzial zu oft nicht ausgeschöpft",
-   "titel": "Borussia kämpft bei Mohya auch gegen das Marktwert-Trauma",
-   "zeit": "2026-12-27T18:39:00.000Z",
    "quelle": "Borussia"
   }
  ]
