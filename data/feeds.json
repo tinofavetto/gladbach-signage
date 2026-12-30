@@ -1,17 +1,77 @@
 {
- "stand": "2026-12-30T11:41:49.649Z",
+ "stand": "2026-12-30T19:18:50.124Z",
  "news": [
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "RSV startet makellos in die Zwischenrunde – alles zum Turnier im Liveblog",
+   "zeit": "2026-12-30T16:47:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Filialschließung zum Jahresende",
+   "titel": "„Das ist so schade“ – Moderiese „P&C“ verabschiedet sich aus Gladbach",
+   "zeit": "2026-12-30T16:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Veranstaltung in Mönchengladbach",
+   "titel": "Erste Bilanz der „Winterlichter“ am Schloss Rheydt – „Wir sind zufrieden“",
+   "zeit": "2026-12-30T16:25:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Niedrige Spritpreise in Mönchengladbach",
+   "titel": "„Sie stehen seit heute früh Schlange fürs Tanken“",
+   "zeit": "2026-12-30T16:20:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Zwei Tage lang",
+   "titel": "„Einfach sagenhaft“ – halb Gladbach hilft bei Suche nach verschollenem Auto",
+   "zeit": "2026-12-30T16:15:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "A52 bei Mönchengladbach",
+   "titel": "Unbekannter mit E-Scooter wirft Böller auf Autobahn",
+   "zeit": "2026-12-30T16:08:38.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Apotheken in Mönchengladbach",
+   "titel": "Zuzahlungen für verschriebene Arzneimittel steigen zum Jahreswechsel",
+   "zeit": "2026-12-30T16:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ersatzmann aus Bologna",
+   "titel": "Borussia hat in Martin Vitík offenbar einen neuen Innenverteidiger gefunden",
+   "zeit": "2026-12-30T15:53:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "U23-Torjäger der Vorsaison",
+   "titel": "Die Halbjahres-Bilanz von Gladbach-Leihgabe Urbich in Braunschweig",
+   "zeit": "2026-12-30T15:51:41.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Überführung in Mönchengladbach",
+   "titel": "Hunderte Fußgänger für Test der neuen Brücke Bettrather Straße gesucht",
+   "zeit": "2026-12-30T15:41:30.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Schlecht, aber nicht so schlecht",
+   "titel": "Warum Borussia auf Platz 14 stehen müsste",
+   "zeit": "2026-12-30T13:15:00.000Z",
+   "quelle": "Borussia"
+  },
   {
    "dach": "Die Abgänge des Sommers",
    "titel": "Wer fehlt Borussia am meisten? Elvedi auf Platz eins",
    "zeit": "2026-12-30T11:23:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Armut in Mönchengladbach",
-   "titel": "Gespräch mit „Gänsehaut unter meinem Pullover“",
-   "zeit": "2026-12-30T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Im TV und Stream",
@@ -35,66 +95,6 @@
    "dach": "Netzer gratuliert Vogts zum 80. Geburtstag",
    "titel": "„Berti ist eine der größten Persönlichkeiten des deutschen Fußballs“",
    "zeit": "2026-12-30T08:40:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Ein Rückkehrer und ein Offensivspieler",
-   "titel": "Nettetal präsentiert zwei Neuzugänge",
-   "zeit": "2026-12-30T06:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Auto von Mann aus Niederkrüchten verschollen",
-   "titel": "Opa parkt sein Auto – fieberhafte Suche in den Straßen von Mönchengladbach",
-   "zeit": "2026-12-30T05:20:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "„Die Seele des Klubs“",
-   "titel": "Berti Vogts wird 80 – er ist der Ur-Borusse",
-   "zeit": "2026-12-30T05:06:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Kliniken Maria Hilf Mönchengladbach ",
-   "titel": "Nach 21 Jahren – Chefarztwechsel in der Klinik für Urologie",
-   "zeit": "2026-12-30T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Filialschließung zum Jahresende",
-   "titel": "„Das ist so schade“ – Moderiese „P&C“ verabschiedet sich aus Gladbach",
-   "zeit": "2026-12-30T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Ehemaliges Klinik-Gelände in Mönchengladbach",
-   "titel": "Projekt von Schleiff auf Maria-Hilf-Areal für Preis nominiert",
-   "zeit": "2026-12-30T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Nach Schröders Ansage",
-   "titel": "Gladbach-Trainer Blessin braucht jetzt eine klare Kaderkante",
-   "zeit": "2026-12-29T16:14:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "„Mod’s Hair“ in Mönchengladbach",
-   "titel": "Friseursalon nahe des Alten Marktes durch Brandstiftung beschädigt",
-   "zeit": "2026-12-29T14:46:04.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Nahe Mönchengladbach-Hardt",
-   "titel": "Verfolgungsjagd auf der A61 – 23-jähriger flieht mit 180 Stundenkilometern",
-   "zeit": "2026-12-29T14:42:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Einziges Spiel vor dem Restart",
-   "titel": "Borussia testet gegen Konkurrenten im Abstiegskampf",
-   "zeit": "2026-12-29T12:05:00.000Z",
    "quelle": "Borussia"
   }
  ]
