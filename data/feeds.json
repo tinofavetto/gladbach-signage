@@ -1,9 +1,21 @@
 {
- "stand": "2026-12-30T19:18:50.124Z",
+ "stand": "2026-12-31T00:36:22.801Z",
  "news": [
   {
    "dach": "Hallenstadtmeisterschaft Mönchengladbach",
-   "titel": "RSV startet makellos in die Zwischenrunde – alles zum Turnier im Liveblog",
+   "titel": "Spannendes Herzschlagfinale – RSV und PSV ziehen in die Endrunde ein",
+   "zeit": "2026-12-30T21:37:07.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Medizincheck steht noch aus",
+   "titel": "Borussia hat in Martin Vitík einen neuen Innenverteidiger gefunden",
+   "zeit": "2026-12-30T19:25:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Hallenstadtmeisterschaft Mönchengladbach",
+   "titel": "Acht Teams kämpfen in der Endrunde um die Krone – alles zum Turnier im Liveblog",
    "zeit": "2026-12-30T16:47:00.000Z",
    "quelle": "Mönchengladbach"
   },
@@ -44,22 +56,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "Ersatzmann aus Bologna",
-   "titel": "Borussia hat in Martin Vitík offenbar einen neuen Innenverteidiger gefunden",
-   "zeit": "2026-12-30T15:53:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
    "dach": "U23-Torjäger der Vorsaison",
    "titel": "Die Halbjahres-Bilanz von Gladbach-Leihgabe Urbich in Braunschweig",
    "zeit": "2026-12-30T15:51:41.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Überführung in Mönchengladbach",
-   "titel": "Hunderte Fußgänger für Test der neuen Brücke Bettrather Straße gesucht",
-   "zeit": "2026-12-30T15:41:30.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Schlecht, aber nicht so schlecht",
