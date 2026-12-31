@@ -1,6 +1,48 @@
 {
- "stand": "2026-12-31T00:36:22.801Z",
+ "stand": "2026-12-31T12:03:53.338Z",
  "news": [
+  {
+   "dach": "Betrugsfälle in Mönchengladbach",
+   "titel": "Die kriminelle Serie der falschen Wasserwerkerinnen",
+   "zeit": "2026-12-31T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Verletzungspech und fehlende Konstanz",
+   "titel": "Nettetal wartet weiter auf den Turnaround in dieser Spielzeit",
+   "zeit": "2026-12-31T09:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Mutmacher zum Jahreswechsel",
+   "titel": "Wundersame Rettungen – So gelangen sie in Gladbach und anderswo",
+   "zeit": "2026-12-31T05:23:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Die Redaktion Mönchengladbach präsentiert",
+   "titel": "27 Gründe, sich auf 2027 zu freuen",
+   "zeit": "2026-12-31T05:16:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Zahlen von IT.NRW",
+   "titel": "So viele Gladbacher brauchen Hilfe zur stationären Pflege",
+   "zeit": "2026-12-31T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Agentur für Arbeit in Mönchengladbach",
+   "titel": "„Wir müssen manchmal Jobwechsel-Gespräche in der Mittagspause führen“",
+   "zeit": "2026-12-31T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Trainerin und Autorin aus Mönchengladbach",
+   "titel": "„Pilates nimmt Rücksicht auf die Anatomie eines Menschen“",
+   "zeit": "2026-12-31T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Hallenstadtmeisterschaft Mönchengladbach",
    "titel": "Spannendes Herzschlagfinale – RSV und PSV ziehen in die Endrunde ein",
@@ -17,42 +59,6 @@
    "dach": "Hallenstadtmeisterschaft Mönchengladbach",
    "titel": "Acht Teams kämpfen in der Endrunde um die Krone – alles zum Turnier im Liveblog",
    "zeit": "2026-12-30T16:47:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Filialschließung zum Jahresende",
-   "titel": "„Das ist so schade“ – Moderiese „P&C“ verabschiedet sich aus Gladbach",
-   "zeit": "2026-12-30T16:30:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Veranstaltung in Mönchengladbach",
-   "titel": "Erste Bilanz der „Winterlichter“ am Schloss Rheydt – „Wir sind zufrieden“",
-   "zeit": "2026-12-30T16:25:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Niedrige Spritpreise in Mönchengladbach",
-   "titel": "„Sie stehen seit heute früh Schlange fürs Tanken“",
-   "zeit": "2026-12-30T16:20:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Zwei Tage lang",
-   "titel": "„Einfach sagenhaft“ – halb Gladbach hilft bei Suche nach verschollenem Auto",
-   "zeit": "2026-12-30T16:15:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "A52 bei Mönchengladbach",
-   "titel": "Unbekannter mit E-Scooter wirft Böller auf Autobahn",
-   "zeit": "2026-12-30T16:08:38.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Apotheken in Mönchengladbach",
-   "titel": "Zuzahlungen für verschriebene Arzneimittel steigen zum Jahreswechsel",
-   "zeit": "2026-12-30T16:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
   {
@@ -89,12 +95,6 @@
    "dach": "Jürgen Klinsmann im Interview",
    "titel": "„Berti Vogts hat mir in allen Phasen meiner Karriere viel gegeben“",
    "zeit": "2026-12-30T08:53:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Netzer gratuliert Vogts zum 80. Geburtstag",
-   "titel": "„Berti ist eine der größten Persönlichkeiten des deutschen Fußballs“",
-   "zeit": "2026-12-30T08:40:00.000Z",
    "quelle": "Borussia"
   }
  ]
