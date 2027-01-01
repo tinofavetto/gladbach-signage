@@ -1,6 +1,36 @@
 {
- "stand": "2026-12-31T20:06:33.243Z",
+ "stand": "2027-01-01T12:27:42.027Z",
  "news": [
+  {
+   "dach": "Medizincheck am Samstag",
+   "titel": "Borussia hat in Martin Vitík einen neuen Innenverteidiger gefunden",
+   "zeit": "2027-01-01T11:56:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Ein Februar voller Konzerte in Mönchengladbach",
+   "titel": "Wintermusik kehrt auch 2027 zurück – das ist das Pogramm",
+   "zeit": "2027-01-01T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Ausblick auf das neue Jahr",
+   "titel": "Diese Termine 2027 sollten sich Borussia-Fans vormerken",
+   "zeit": "2027-01-01T10:31:37.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Kochen in Mönchengladbach",
+   "titel": "Eine Anleitung für mehr Kreativität in der Küche",
+   "zeit": "2027-01-01T06:17:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Endrunde Hallenstadtmeisterschaft",
+   "titel": "„Die Mannschaft, die gewillter ist, es zur Not zu erzwingen, hat die Nase vorne“",
+   "zeit": "2027-01-01T04:30:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Die Abgänge des Sommers",
    "titel": "Elvedi fehlt Borussia am meisten – auch dank ihm verlängert Leeds mit Farke",
@@ -56,30 +86,6 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Die Redaktion Mönchengladbach präsentiert",
-   "titel": "27 Gründe, sich auf 2027 zu freuen",
-   "zeit": "2026-12-31T05:16:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Zahlen von IT.NRW",
-   "titel": "So viele Gladbacher brauchen Hilfe zur stationären Pflege",
-   "zeit": "2026-12-31T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Agentur für Arbeit in Mönchengladbach",
-   "titel": "„Wir müssen manchmal Jobwechsel-Gespräche in der Mittagspause führen“",
-   "zeit": "2026-12-31T04:10:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Medizincheck steht noch aus",
-   "titel": "Borussia hat in Martin Vitík einen neuen Innenverteidiger gefunden",
-   "zeit": "2026-12-30T19:25:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
    "dach": "U23-Torjäger der Vorsaison",
    "titel": "Die Halbjahres-Bilanz von Gladbach-Leihgabe Urbich in Braunschweig",
    "zeit": "2026-12-30T15:51:41.000Z",
@@ -89,12 +95,6 @@
    "dach": "Schlecht, aber nicht so schlecht",
    "titel": "Warum Borussia auf Platz 14 stehen müsste",
    "zeit": "2026-12-30T13:15:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Im TV und Stream",
-   "titel": "Borussia Mönchengladbach gegen den SC Paderborn – hier können Fans die Partie live sehen",
-   "zeit": "2026-12-30T10:04:00.000Z",
    "quelle": "Borussia"
   }
  ]
