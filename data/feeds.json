@@ -1,6 +1,54 @@
 {
- "stand": "2027-01-01T12:27:42.027Z",
+ "stand": "2027-01-01T20:22:41.903Z",
  "news": [
+  {
+   "dach": "21 Feldspieler, Schmuddelwetter, Feuerwerk",
+   "titel": "Borussen sind am Neujahrsabend ohne Kleindienst und Diks ins Jahr gestartet",
+   "zeit": "2027-01-01T18:02:23.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Einsatz der Feuerwehr Mönchengladbach",
+   "titel": "Rauch aus dem Keller – Bewohner in Grabeskirche untergebracht",
+   "zeit": "2027-01-01T16:51:03.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Unfall in Mönchengladbach",
+   "titel": "Autos kollidieren auf Kreuzung – zwei Verletzte",
+   "zeit": "2027-01-01T16:22:45.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Neujahrsnacht in Mönchengladbach",
+   "titel": "Trio raubt Mann in Rheydt aus – Zeugen gesucht",
+   "zeit": "2027-01-01T14:29:50.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Zu viele Punkte verschenkt“",
+   "titel": "SC Waldniel setzet in der Rückrunde auf bekannten Weg",
+   "zeit": "2027-01-01T14:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Mönchengladbachs Neujahrsbaby 2027",
+   "titel": "Bei ihrer Geburt leuchtete das Feuerwerk vor dem Kreißsaal",
+   "zeit": "2027-01-01T13:32:51.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Unfall am Bismarckplatz in Mönchengladbach",
+   "titel": "Auto erfasst Fußgänger vor Bushaltestelle",
+   "zeit": "2027-01-01T13:06:29.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Silvesternacht in Mönchengladbach",
+   "titel": "Brände, Schlägereien und verletzter Polizist – gemischte Bilanz zum Jahreswechsel",
+   "zeit": "2027-01-01T12:57:17.000Z",
+   "quelle": "Mönchengladbach"
+  },
   {
    "dach": "Medizincheck am Samstag",
    "titel": "Borussia hat in Martin Vitík einen neuen Innenverteidiger gefunden",
@@ -9,7 +57,7 @@
   },
   {
    "dach": "Ein Februar voller Konzerte in Mönchengladbach",
-   "titel": "Wintermusik kehrt auch 2027 zurück – das ist das Pogramm",
+   "titel": "Wintermusik kehrt auch 2027 zurück – das ist das Programm",
    "zeit": "2027-01-01T11:00:00.000Z",
    "quelle": "Mönchengladbach"
   },
@@ -18,18 +66,6 @@
    "titel": "Diese Termine 2027 sollten sich Borussia-Fans vormerken",
    "zeit": "2027-01-01T10:31:37.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Kochen in Mönchengladbach",
-   "titel": "Eine Anleitung für mehr Kreativität in der Küche",
-   "zeit": "2027-01-01T06:17:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Endrunde Hallenstadtmeisterschaft",
-   "titel": "„Die Mannschaft, die gewillter ist, es zur Not zu erzwingen, hat die Nase vorne“",
-   "zeit": "2027-01-01T04:30:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Die Abgänge des Sommers",
@@ -44,40 +80,10 @@
    "quelle": "Borussia"
   },
   {
-   "dach": "Grundschulkinder spenden für Tierheim",
-   "titel": "GGS Neuwerk spendet für das Tierheim",
-   "zeit": "2026-12-31T16:11:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Eigenschaften, die uns weiterhelfen werden“",
-   "titel": "VSF Amern verstärken die Defensive mit Verteidiger aus Düsseldorf",
-   "zeit": "2026-12-31T14:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Rückblick aus Mönchengladbach",
-   "titel": "Das waren die Bilder des Jahres 2026",
-   "zeit": "2026-12-31T14:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Einsatzstatistik und Marktwert",
    "titel": "Reynas Entwicklung in Straßburg ist ärgerlich für Gladbach",
    "zeit": "2026-12-31T12:13:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Betrugsfälle in Mönchengladbach",
-   "titel": "Die kriminelle Serie der falschen Wasserwerkerinnen",
-   "zeit": "2026-12-31T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Verletzungspech und fehlende Konstanz",
-   "titel": "Nettetal wartet weiter auf den Turnaround in dieser Spielzeit",
-   "zeit": "2026-12-31T09:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Mutmacher zum Jahreswechsel",
@@ -89,12 +95,6 @@
    "dach": "U23-Torjäger der Vorsaison",
    "titel": "Die Halbjahres-Bilanz von Gladbach-Leihgabe Urbich in Braunschweig",
    "zeit": "2026-12-30T15:51:41.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Schlecht, aber nicht so schlecht",
-   "titel": "Warum Borussia auf Platz 14 stehen müsste",
-   "zeit": "2026-12-30T13:15:00.000Z",
    "quelle": "Borussia"
   }
  ]
