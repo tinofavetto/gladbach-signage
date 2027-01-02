@@ -1,11 +1,53 @@
 {
- "stand": "2027-01-01T20:22:41.903Z",
+ "stand": "2027-01-02T11:15:08.061Z",
  "news": [
   {
-   "dach": "21 Feldspieler, Schmuddelwetter, Feuerwerk",
-   "titel": "Borussen sind am Neujahrsabend ohne Kleindienst und Diks ins Jahr gestartet",
-   "zeit": "2027-01-01T18:02:23.000Z",
+   "dach": "Kolumne Mensch Gladbach",
+   "titel": "Ausgeböllert und aufgetankt",
+   "zeit": "2027-01-02T11:00:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "22 Feldspieler, Schmuddelwetter, Feuerwerk",
+   "titel": "Borussia ist am Neujahrsabend ohne Kleindienst und Diks ins Jahr gestartet",
+   "zeit": "2027-01-02T10:44:00.000Z",
    "quelle": "Borussia"
+  },
+  {
+   "dach": "Einziges Spiel vor dem Restart",
+   "titel": "Borussia testet gegen Konkurrenten im Abstiegskampf",
+   "zeit": "2027-01-02T10:22:00.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Borussias Torwart-Talent",
+   "titel": "Pereira Cardoso kommt zurück – und geht in die Schweiz",
+   "zeit": "2027-01-02T09:12:13.000Z",
+   "quelle": "Borussia"
+  },
+  {
+   "dach": "Mönchengladbachs Neujahrsbaby 2027",
+   "titel": "Bei ihrer Geburt leuchtete das Feuerwerk vor dem Kreißsaal",
+   "zeit": "2027-01-02T06:41:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "„Das Wesen der Zauberei lebt vom Geheimen“",
+   "titel": "Zu Gast bei den Magiern von Mönchengladbach",
+   "zeit": "2027-01-02T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Gas, Müll, Grundsteuer und mehr",
+   "titel": "Was 2027 alles teurer wird – und was nicht",
+   "zeit": "2027-01-02T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
+  },
+  {
+   "dach": "Bilanz nach zwei Jahren",
+   "titel": "Was die magische Grenze im Rheydter Hauptbahnhof bringt",
+   "zeit": "2027-01-02T04:10:00.000Z",
+   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Einsatz der Feuerwehr Mönchengladbach",
@@ -26,40 +68,10 @@
    "quelle": "Mönchengladbach"
   },
   {
-   "dach": "„Zu viele Punkte verschenkt“",
-   "titel": "SC Waldniel setzet in der Rückrunde auf bekannten Weg",
-   "zeit": "2027-01-01T14:00:00.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Mönchengladbachs Neujahrsbaby 2027",
-   "titel": "Bei ihrer Geburt leuchtete das Feuerwerk vor dem Kreißsaal",
-   "zeit": "2027-01-01T13:32:51.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Unfall am Bismarckplatz in Mönchengladbach",
-   "titel": "Auto erfasst Fußgänger vor Bushaltestelle",
-   "zeit": "2027-01-01T13:06:29.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
-   "dach": "Silvesternacht in Mönchengladbach",
-   "titel": "Brände, Schlägereien und verletzter Polizist – gemischte Bilanz zum Jahreswechsel",
-   "zeit": "2027-01-01T12:57:17.000Z",
-   "quelle": "Mönchengladbach"
-  },
-  {
    "dach": "Medizincheck am Samstag",
    "titel": "Borussia hat in Martin Vitík einen neuen Innenverteidiger gefunden",
    "zeit": "2027-01-01T11:56:00.000Z",
    "quelle": "Borussia"
-  },
-  {
-   "dach": "Ein Februar voller Konzerte in Mönchengladbach",
-   "titel": "Wintermusik kehrt auch 2027 zurück – das ist das Programm",
-   "zeit": "2027-01-01T11:00:00.000Z",
-   "quelle": "Mönchengladbach"
   },
   {
    "dach": "Ausblick auf das neue Jahr",
@@ -83,18 +95,6 @@
    "dach": "Einsatzstatistik und Marktwert",
    "titel": "Reynas Entwicklung in Straßburg ist ärgerlich für Gladbach",
    "zeit": "2026-12-31T12:13:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "Mutmacher zum Jahreswechsel",
-   "titel": "Wundersame Rettungen – So gelangen sie in Gladbach und anderswo",
-   "zeit": "2026-12-31T05:23:00.000Z",
-   "quelle": "Borussia"
-  },
-  {
-   "dach": "U23-Torjäger der Vorsaison",
-   "titel": "Die Halbjahres-Bilanz von Gladbach-Leihgabe Urbich in Braunschweig",
-   "zeit": "2026-12-30T15:51:41.000Z",
    "quelle": "Borussia"
   }
  ]
